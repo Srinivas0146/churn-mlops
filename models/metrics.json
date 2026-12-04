@@ -1,0 +1,60 @@
+{
+  "best_model": "LogisticRegression",
+  "sklearn_version": "1.9.1",
+  "models": {
+    "LogisticRegression": {
+      "cv_roc_auc": 0.7747,
+      "accuracy": 0.6933,
+      "precision": 0.512,
+      "recall": 0.6737,
+      "f1": 0.5818,
+      "roc_auc": 0.7693,
+      "confusion_matrix": [
+        [
+          144,
+          61
+        ],
+        [
+          31,
+          64
+        ]
+      ]
+    },
+    "RandomForest": {
+      "cv_roc_auc": 0.7404,
+      "accuracy": 0.6767,
+      "precision": 0.49,
+      "recall": 0.5158,
+      "f1": 0.5026,
+      "roc_auc": 0.7332,
+      "confusion_matrix": [
+        [
+          154,
+          51
+        ],
+        [
+          46,
+          49
+        ]
+      ]
+    },
+    "GradientBoosting": {
+      "cv_roc_auc": 0.7267,
+      "accuracy": 0.7167,
+      "precision": 0.5758,
+      "recall": 0.4,
+      "f1": 0.472,
+      "roc_auc": 0.7267,
+      "confusion_matrix": [
+        [
+          177,
+          28
+        ],
+        [
+          57,
+          38
+        ]
+      ]
+    }
+  }
+}

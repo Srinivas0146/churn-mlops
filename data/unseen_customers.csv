@@ -1,0 +1,21 @@
+customer_id,tenure_months,monthly_charges_inr,total_charges_inr,contract_type,internet_service,phone_service,tech_support,streaming_service,payment_method,support_calls_last_90_days,late_payments_last_6_months
+CUST09001,44,1224.17,59757.62,Two year,Fiber,Yes,No,No,Credit card,1,1
+CUST09002,2,1816.02,3418.06,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,1,2
+CUST09003,71,1615.77,122142.61,Month-to-month,Fiber,No,Yes,Yes,Electronic check,3,0
+CUST09004,30,786.77,23915.57,One year,DSL,Yes,No,No,Mailed check,1,1
+CUST09005,72,1503.09,104540.73,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,1,1
+CUST09006,64,1412.39,100307.14,One year,DSL,Yes,No,Yes,Mailed check,4,0
+CUST09007,68,1515.13,103175.95,One year,Fiber,Yes,No,Yes,Electronic check,2,0
+CUST09008,47,1226.38,59080.98,Month-to-month,Fiber,Yes,No,No,Credit card,2,2
+CUST09009,55,1181.51,61374.91,One year,DSL,Yes,No,Yes,Credit card,3,1
+CUST09010,40,1893.16,76574.96,One year,Fiber,Yes,Yes,Yes,Credit card,2,1
+CUST09011,53,1062.46,62188.23,Month-to-month,DSL,Yes,No,No,Bank transfer,3,0
+CUST09012,59,1308.27,74983.35,Month-to-month,Fiber,Yes,No,No,Mailed check,2,1
+CUST09013,29,1603.57,44932.05,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,0,0
+CUST09014,8,574.96,4659.96,One year,None,Yes,No,No,Credit card,3,1
+CUST09015,27,1802.87,50452.74,One year,Fiber,Yes,Yes,Yes,Bank transfer,0,1
+CUST09016,10,426.86,4120.22,One year,None,Yes,No,No,Credit card,2,2
+CUST09017,30,1476.57,45179.48,Two year,DSL,Yes,No,Yes,Mailed check,1,0
+CUST09018,31,1733.27,48238.74,Two year,Fiber,Yes,Yes,Yes,Bank transfer,3,0
+CUST09019,4,1339.99,5440.32,One year,Fiber,Yes,Yes,No,Credit card,1,0
+CUST09020,10,1512.39,15262.07,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,0

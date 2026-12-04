@@ -1,0 +1,1501 @@
+customer_id,tenure_months,monthly_charges_inr,total_charges_inr,contract_type,internet_service,phone_service,tech_support,streaming_service,payment_method,support_calls_last_90_days,late_payments_last_6_months,churn
+CUST00001,69,1409.3,94447.97,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,0,0,Not Churn
+CUST00002,48,1235.75,58899.35,Two year,DSL,Yes,Yes,Yes,Electronic check,0,1,Not Churn
+CUST00003,58,1662.51,93308.76,One year,Fiber,Yes,No,Yes,Electronic check,4,1,Not Churn
+CUST00004,60,1195.87,77000.41,One year,DSL,Yes,No,No,Mailed check,2,1,Not Churn
+CUST00005,58,1553.47,98814.63,One year,DSL,Yes,No,Yes,Credit card,2,2,Churn
+CUST00006,2,618.74,1144.84,One year,None,Yes,No,No,Mailed check,1,0,Not Churn
+CUST00007,44,1315.13,61194.73,One year,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00008,40,,58527.19,Month-to-month,DSL,Yes,No,Yes,Electronic check,2,3,Churn
+CUST00009,4,1336.61,4938.16,Two year,Fiber,Yes,No,No,Mailed check,1,0,Not Churn
+CUST00010,2,1190.23,2124.92,One year,DSL,Yes,No,Yes,Mailed check,1,1,Not Churn
+CUST00011,28,1474.11,37518.8,Month-to-month,Fiber,Yes,No,No,Mailed check,1,0,Churn
+CUST00012,46,1949.54,82180.61,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,2,1,Not Churn
+CUST00013,43,1367.64,55579.78,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,0,0,Not Churn
+CUST00014,46,1247.98,54600.37,Month-to-month,DSL,Yes,Yes,No,,0,0,Not Churn
+CUST00015,46,1358.94,61205.1,Month-to-month,DSL,Yes,No,Yes,Electronic check,4,0,Not Churn
+CUST00016,30,1296.06,39760.93,Month-to-month,DSL,Yes,No,Yes,Bank transfer,4,1,Not Churn
+CUST00017,26,1924.83,,One year,Fiber,Yes,Yes,Yes,Bank transfer,1,3,Churn
+CUST00018,61,379.39,22087.24,Month-to-month,None,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST00019,66,1022.73,70738.48,One year,DSL,Yes,No,No,Credit card,2,1,Churn
+CUST00020,15,884.37,13579.67,Month-to-month,DSL,No,No,No,Electronic check,0,0,Not Churn
+CUST00021,28,1440.62,38748.95,Month-to-month,Fiber,Yes,No,Yes,Electronic check,1,1,Churn
+CUST00022,50,916.65,45260.4,Month-to-month,DSL,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST00023,57,927.0,57668.05,One year,DSL,No,No,No,Credit card,3,0,Not Churn
+CUST00024,27,1610.57,44506.07,Month-to-month,,Yes,Yes,Yes,Bank transfer,0,2,Churn
+CUST00025,64,489.26,29481.63,Month-to-month,None,No,No,No,Bank transfer,1,0,Not Churn
+CUST00026,15,1218.36,17410.63,Two year,DSL,Yes,No,Yes,Electronic check,1,1,Not Churn
+CUST00027,25,1483.11,37602.38,One year,Fiber,Yes,No,Yes,Mailed check,1,2,Churn
+CUST00028,7,694.9,4747.85,Two year,None,Yes,No,No,Credit card,0,1,Not Churn
+CUST00029,70,1383.93,90463.88,One year,DSL,Yes,No,Yes,Mailed check,0,1,Not Churn
+CUST00030,65,1718.93,122782.3,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,1,0,Churn
+CUST00031,12,300.0,3468.8,One year,None,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00032,10,1917.67,19166.67,One year,Fiber,Yes,Yes,Yes,Electronic check,1,0,Not Churn
+CUST00033,48,1077.37,47755.78,Month-to-month,DSL,Yes,No,No,Mailed check,3,2,Not Churn
+CUST00034,66,678.55,42210.45,Month-to-month,None,Yes,No,No,Credit card,0,1,Not Churn
+CUST00035,23,1141.41,,Two year,Fiber,No,No,No,Mailed check,2,0,Not Churn
+CUST00036,33,1380.19,49411.6,One year,Fiber,Yes,No,No,Bank transfer,0,0,Churn
+CUST00037,31,1328.29,45333.87,Month-to-month,Fiber,No,No,Yes,Electronic check,4,0,Churn
+CUST00038,58,700.41,44146.95,One year,None,Yes,No,No,Bank transfer,1,1,Not Churn
+CUST00039,42,,64516.37,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,3,0,Not Churn
+CUST00040,19,1288.38,26539.24,Two year,DSL,Yes,No,Yes,Bank transfer,2,2,Churn
+CUST00041,8,1619.47,13885.63,Month-to-month,Fiber,Yes,No,Yes,Mailed check,2,0,Churn
+CUST00042,59,583.81,35571.64,Two year,None,Yes,No,No,Mailed check,3,0,Not Churn
+CUST00043,43,1676.92,67497.08,Month-to-month,Fiber,Yes,Yes,Yes,,1,1,Churn
+CUST00044,70,1541.03,109471.6,Two year,Fiber,Yes,No,Yes,,3,1,Not Churn
+CUST00045,29,1479.83,46610.51,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,1,0,Not Churn
+CUST00046,40,807.97,33331.98,One year,DSL,Yes,No,No,Electronic check,0,1,Not Churn
+CUST00047,,644.97,37075.64,Month-to-month,DSL,No,No,No,Electronic check,0,1,Not Churn
+CUST00048,62,593.79,38419.24,One year,,Yes,No,No,Credit card,0,1,Not Churn
+CUST00049,14,1143.31,17492.49,Month-to-month,DSL,Yes,No,No,Credit card,1,0,Not Churn
+CUST00050,23,1804.12,45232.01,One year,Fiber,Yes,Yes,Yes,Bank transfer,2,1,Not Churn
+CUST00051,1,1470.75,1567.44,Two year,Fiber,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST00052,28,1593.18,40952.23,Month-to-month,Fiber,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST00053,58,,73234.84,Two year,Fiber,Yes,No,No,Bank transfer,5,1,Not Churn
+CUST00054,48,1186.63,56524.08,Two year,DSL,Yes,No,No,Mailed check,2,1,Not Churn
+CUST00055,30,1058.29,35240.97,Month-to-month,Fiber,Yes,No,No,Mailed check,3,0,Not Churn
+CUST00056,51,1772.0,98176.52,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,4,0,Churn
+CUST00057,55,635.58,37328.6,Month-to-month,None,Yes,No,No,Bank transfer,0,2,Not Churn
+CUST00058,10,1685.1,,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,0,1,Not Churn
+CUST00059,61,1433.38,89027.22,Month-to-month,DSL,Yes,Yes,Yes,Credit card,4,1,Not Churn
+CUST00060,8,1331.82,11638.09,Month-to-month,Fiber,Yes,No,No,Credit card,2,0,Churn
+CUST00061,4,664.66,2525.67,Month-to-month,None,Yes,No,No,Electronic check,0,0,Churn
+CUST00062,9,1378.59,13667.41,Month-to-month,Fiber,Yes,No,No,Mailed check,1,0,Churn
+CUST00063,49,1486.74,67253.76,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,2,2,Not Churn
+CUST00064,14,1610.44,20124.16,Month-to-month,DSL,Yes,Yes,Yes,Credit card,0,2,Not Churn
+CUST00065,5,1047.35,5650.6,Two year,DSL,Yes,No,No,Mailed check,0,0,Not Churn
+CUST00066,60,1438.01,89372.26,One year,DSL,Yes,Yes,Yes,Electronic check,0,0,Not Churn
+CUST00067,51,1637.16,91223.5,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,1,Not Churn
+CUST00068,52,1443.6,71027.95,One year,Fiber,Yes,Yes,No,Mailed check,2,0,Not Churn
+CUST00069,51,1585.54,86192.97,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,4,2,Not Churn
+CUST00070,38,1533.58,60607.1,One year,DSL,Yes,Yes,Yes,Credit card,1,0,Not Churn
+CUST00071,11,1578.08,17601.76,Month-to-month,DSL,Yes,No,Yes,Credit card,1,0,Churn
+CUST00072,10,1407.84,13990.75,One year,DSL,Yes,Yes,No,Electronic check,2,0,Churn
+CUST00073,44,1205.47,48567.55,One year,DSL,Yes,No,No,Credit card,2,0,Not Churn
+CUST00074,58,939.95,50576.42,Month-to-month,DSL,Yes,No,No,Mailed check,3,0,Not Churn
+CUST00075,67,754.24,51948.93,Month-to-month,None,Yes,No,No,Bank transfer,1,2,Not Churn
+CUST00076,63,1403.89,85170.14,Month-to-month,Fiber,Yes,No,No,Mailed check,0,1,Not Churn
+CUST00077,,1360.02,75842.85,Month-to-month,DSL,Yes,No,Yes,Mailed check,0,0,Not Churn
+CUST00078,27,1965.24,50236.58,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,3,0,Not Churn
+CUST00079,27,1506.9,41938.62,Month-to-month,Fiber,Yes,Yes,No,,2,1,Churn
+CUST00080,56,1603.76,87944.52,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,2,Not Churn
+CUST00081,46,758.33,36459.47,Month-to-month,None,Yes,No,No,Mailed check,0,2,Not Churn
+CUST00082,5,1416.14,7263.67,Month-to-month,DSL,Yes,No,Yes,Mailed check,3,0,Churn
+CUST00083,26,1591.51,37045.74,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,1,0,Churn
+CUST00084,63,727.0,42781.39,One year,None,Yes,No,No,Credit card,1,0,Not Churn
+CUST00085,1,1805.02,1904.41,Two year,Fiber,Yes,No,Yes,Mailed check,5,1,Not Churn
+CUST00086,5,416.9,2077.12,One year,None,Yes,No,No,Bank transfer,3,0,Churn
+CUST00087,59,591.02,36034.2,Month-to-month,None,Yes,No,No,Bank transfer,2,1,Not Churn
+CUST00088,38,512.57,20438.78,Month-to-month,None,Yes,No,No,Mailed check,2,1,Not Churn
+CUST00089,59,837.72,52385.14,Two year,DSL,Yes,No,Yes,Electronic check,1,1,Not Churn
+CUST00090,33,1576.55,49928.36,One year,Fiber,Yes,Yes,No,Mailed check,3,0,Not Churn
+CUST00091,19,561.29,11668.35,Month-to-month,None,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00092,56,1402.87,75374.42,Month-to-month,Fiber,Yes,No,No,Electronic check,2,0,Churn
+CUST00093,48,1233.38,64459.66,Month-to-month,Fiber,Yes,No,No,Electronic check,2,0,Not Churn
+CUST00094,15,1303.79,19962.94,Month-to-month,Fiber,No,Yes,No,Bank transfer,1,3,Churn
+CUST00095,38,1711.13,67058.59,One year,Fiber,Yes,No,Yes,Bank transfer,1,1,Churn
+CUST00096,42,1290.41,50632.2,Month-to-month,DSL,Yes,No,Yes,Electronic check,2,2,Churn
+CUST00097,37,1531.7,51328.4,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,2,0,Not Churn
+CUST00098,27,1313.82,36463.51,Two year,DSL,Yes,No,Yes,Electronic check,2,2,Not Churn
+CUST00099,47,1575.71,77673.15,Month-to-month,Fiber,Yes,No,Yes,Electronic check,2,0,Not Churn
+CUST00100,56,1373.43,81817.47,Month-to-month,Fiber,Yes,No,No,Credit card,4,1,Not Churn
+CUST00101,37,1064.53,,Month-to-month,Fiber,Yes,No,No,Credit card,1,0,Churn
+CUST00102,12,1425.01,15660.36,Month-to-month,DSL,Yes,Yes,No,Bank transfer,0,1,Not Churn
+CUST00103,13,1565.59,19624.78,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST00104,63,1380.29,91966.94,One year,DSL,Yes,No,Yes,Mailed check,2,1,Not Churn
+CUST00105,27,321.2,8546.25,Month-to-month,None,Yes,No,No,Electronic check,3,0,Churn
+CUST00106,2,650.48,,Month-to-month,None,Yes,No,No,Mailed check,0,2,Churn
+CUST00107,9,1061.92,9014.87,One year,DSL,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00108,13,1140.34,16252.93,Month-to-month,Fiber,No,No,Yes,Electronic check,1,1,Not Churn
+CUST00109,67,655.35,43942.21,Month-to-month,DSL,No,No,No,Electronic check,0,1,Not Churn
+CUST00110,71,1194.78,91484.34,Month-to-month,Fiber,Yes,No,No,Credit card,0,1,Not Churn
+CUST00111,57,1540.46,92407.8,One year,Fiber,Yes,Yes,No,Credit card,2,0,Not Churn
+CUST00112,37,1074.96,38668.92,Two year,DSL,Yes,No,No,Credit card,1,1,Not Churn
+CUST00113,,1211.82,50568.22,One year,DSL,Yes,No,No,Credit card,2,0,Not Churn
+CUST00114,22,1263.85,27571.89,Month-to-month,DSL,Yes,Yes,No,Mailed check,1,0,Not Churn
+CUST00115,8,1391.55,11648.55,Month-to-month,Fiber,Yes,No,Yes,Mailed check,4,1,Churn
+CUST00116,14,331.22,4832.78,Month-to-month,None,Yes,No,No,Credit card,3,1,Churn
+CUST00117,21,1055.23,,Month-to-month,DSL,Yes,No,No,Electronic check,3,2,Churn
+CUST00118,17,1251.54,23314.96,One year,Fiber,Yes,No,No,Electronic check,4,0,Churn
+CUST00119,59,653.79,41312.11,Month-to-month,DSL,No,No,Yes,Credit card,0,0,Not Churn
+CUST00120,18,1196.69,19638.53,One year,Fiber,Yes,No,No,Electronic check,1,0,Churn
+CUST00121,64,1539.67,95033.37,Month-to-month,Fiber,No,Yes,No,Bank transfer,2,2,Churn
+CUST00122,6,1467.26,8423.89,Two year,Fiber,Yes,No,No,Mailed check,0,0,Not Churn
+CUST00123,5,1355.05,6590.42,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,4,1,Churn
+CUST00124,54,1551.94,83610.62,Month-to-month,Fiber,Yes,No,Yes,Electronic check,2,2,Churn
+CUST00125,51,-20,85885.81,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,1,Not Churn
+CUST00126,,1061.88,48537.99,Two year,DSL,Yes,Yes,No,Bank transfer,3,0,Not Churn
+CUST00127,8,1568.77,11912.08,Month-to-month,Fiber,Yes,No,No,Credit card,1,0,Churn
+CUST00128,29,1225.56,31907.68,Month-to-month,Fiber,Yes,No,No,Credit card,2,1,Churn
+CUST00129,1,1461.9,1523.29,Month-to-month,Fiber,Yes,No,Yes,Credit card,5,2,Churn
+CUST00130,5,600.86,2790.22,One year,None,Yes,No,No,Credit card,0,0,Not Churn
+CUST00131,28,1216.95,,Month-to-month,Fiber,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST00132,59,1439.59,78856.87,Two year,Fiber,Yes,No,No,Credit card,1,3,Not Churn
+CUST00133,70,1197.31,88816.2,Month-to-month,DSL,Yes,Yes,No,Credit card,0,1,Not Churn
+CUST00134,6,1575.13,9776.32,One year,Fiber,Yes,Yes,No,Mailed check,0,2,Churn
+CUST00135,18,1503.56,28352.01,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,1,0,Churn
+CUST00136,1,1066.88,1153.88,One year,DSL,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00137,5,1440.1,7411.26,Two year,Fiber,Yes,Yes,No,Electronic check,0,1,Not Churn
+CUST00138,71,1608.44,123002.4,Two year,Fiber,Yes,No,Yes,Bank transfer,3,1,Not Churn
+CUST00139,22,1381.15,27112.06,One year,Fiber,Yes,No,No,Electronic check,2,2,Churn
+CUST00140,27,753.6,18928.44,Month-to-month,None,Yes,No,No,Mailed check,1,2,Not Churn
+CUST00141,68,719.92,47898.82,Month-to-month,None,Yes,No,No,Credit card,2,0,Not Churn
+CUST00142,40,1635.53,68726.26,Month-to-month,Fiber,Yes,No,Yes,Electronic check,0,1,Not Churn
+CUST00143,32,1411.17,42250.53,One year,Fiber,Yes,No,No,Mailed check,4,0,Churn
+CUST00144,22,1189.17,26825.1,Month-to-month,DSL,Yes,No,Yes,Electronic check,5,1,Not Churn
+CUST00145,26,1367.98,34497.33,One year,DSL,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST00146,54,1123.35,55676.93,Month-to-month,Fiber,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST00147,48,559.92,27535.34,Two year,None,Yes,No,No,Credit card,0,0,Not Churn
+CUST00148,72,300.0,19372.83,Month-to-month,None,No,No,No,Credit card,1,0,Not Churn
+CUST00149,69,1197.21,80138.81,Two year,DSL,Yes,Yes,No,Credit card,1,1,Not Churn
+CUST00150,2,1723.81,3109.33,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,2,0,Churn
+CUST00151,35,1203.13,42976.27,Month-to-month,DSL,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST00152,36,1928.88,68951.7,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,1,1,Churn
+CUST00153,56,1321.16,68902.83,Month-to-month,Fiber,Yes,No,No,Electronic check,3,1,Churn
+CUST00154,61,914.55,52518.67,Two year,Fiber,No,No,No,Mailed check,1,1,Not Churn
+CUST00155,38,1200.73,43397.44,Month-to-month,DSL,Yes,Yes,No,Credit card,2,2,Not Churn
+CUST00156,10,1024.69,9523.16,Two year,,No,No,Yes,Bank transfer,1,0,Not Churn
+CUST00157,52,1388.1,78188.55,Month-to-month,DSL,Yes,Yes,No,Credit card,2,1,Not Churn
+CUST00158,17,911.65,16384.84,Month-to-month,DSL,Yes,No,No,Credit card,0,0,Not Churn
+CUST00159,56,1337.3,73860.15,One year,DSL,Yes,No,Yes,Credit card,3,1,Churn
+CUST00160,27,1543.2,45221.46,One year,DSL,Yes,Yes,Yes,Credit card,1,0,Churn
+CUST00161,12,1093.31,12343.78,Two year,DSL,Yes,No,No,Mailed check,2,0,Churn
+CUST00162,23,1456.83,35525.61,Month-to-month,DSL,Yes,No,Yes,Credit card,2,1,Churn
+CUST00163,9,1556.81,14450.69,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,3,2,Churn
+CUST00164,53,1505.17,87759.7,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,0,1,Not Churn
+CUST00165,58,955.23,51355.22,Month-to-month,DSL,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00166,37,1625.45,54140.91,Month-to-month,Fiber,Yes,Yes,No,Credit card,3,0,Churn
+CUST00167,35,610.14,20015.39,Month-to-month,None,Yes,No,No,Credit card,1,2,Not Churn
+CUST00168,29,1463.86,43823.84,Month-to-month,DSL,Yes,Yes,Yes,,2,1,Not Churn
+CUST00169,27,869.5,25132.83,Month-to-month,None,Yes,No,No,Credit card,1,0,Not Churn
+CUST00170,44,1350.66,63366.79,One year,Fiber,No,No,Yes,Bank transfer,2,0,Not Churn
+CUST00171,63,1119.71,71909.2,One year,DSL,No,No,No,Mailed check,2,0,Not Churn
+CUST00172,72,1180.64,78523.83,One year,Fiber,No,Yes,No,Credit card,0,1,Not Churn
+CUST00173,5,675.69,3135.16,Month-to-month,None,Yes,No,No,Credit card,0,1,Not Churn
+CUST00174,17,1132.38,18649.69,Month-to-month,DSL,Yes,Yes,No,Mailed check,2,0,Not Churn
+CUST00175,72,1340.98,91940.4,Month-to-month,Fiber,No,No,Yes,Credit card,2,1,Not Churn
+CUST00176,34,1357.93,42529.68,Two year,Fiber,Yes,No,No,Electronic check,4,1,Churn
+CUST00177,57,1064.94,61254.53,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00178,37,1376.44,53891.49,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,2,Churn
+CUST00179,47,1283.13,63797.13,One year,DSL,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST00180,56,1243.15,74338.72,Month-to-month,Fiber,Yes,No,No,Credit card,1,0,Churn
+CUST00181,4,1369.06,5618.88,Two year,DSL,Yes,No,Yes,Mailed check,1,1,Churn
+CUST00182,9,1446.17,13924.36,Month-to-month,Fiber,Yes,Yes,No,Mailed check,0,0,Not Churn
+CUST00183,50,1688.4,89632.43,Two year,Fiber,Yes,Yes,Yes,Credit card,2,1,Not Churn
+CUST00184,44,1171.32,54862.93,One year,DSL,Yes,Yes,No,Mailed check,3,1,Not Churn
+CUST00185,19,1947.1,35406.48,One year,Fiber,Yes,Yes,Yes,Mailed check,2,2,Not Churn
+CUST00186,63,1470.74,89351.77,Two year,Fiber,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST00187,41,937.87,38861.75,One year,DSL,No,No,No,Bank transfer,2,0,Not Churn
+CUST00188,71,1149.7,87713.41,Month-to-month,DSL,Yes,No,Yes,Mailed check,3,0,Not Churn
+CUST00189,60,1172.12,70546.48,Month-to-month,DSL,Yes,Yes,No,Bank transfer,0,2,Not Churn
+CUST00190,4,1283.84,5149.23,One year,DSL,Yes,Yes,No,Bank transfer,0,1,Not Churn
+CUST00191,15,1530.44,22398.31,Month-to-month,DSL,Yes,Yes,Yes,Credit card,1,2,Not Churn
+CUST00192,55,1206.65,66303.21,One year,DSL,Yes,Yes,Yes,Electronic check,2,1,Not Churn
+CUST00193,49,1378.78,73738.6,Month-to-month,Fiber,No,Yes,Yes,Bank transfer,4,0,Churn
+CUST00194,24,1174.17,30554.42,One year,Fiber,No,Yes,No,Electronic check,0,1,Churn
+CUST00195,38,1402.96,51227.91,Two year,DSL,Yes,Yes,Yes,Bank transfer,1,0,Churn
+CUST00196,22,614.12,13643.15,Month-to-month,None,Yes,No,No,Bank transfer,2,2,Churn
+CUST00197,10,1184.81,11535.72,Month-to-month,DSL,Yes,Yes,No,Credit card,1,1,Churn
+CUST00198,55,916.39,55517.58,One year,DSL,Yes,No,No,Bank transfer,1,2,Not Churn
+CUST00199,63,1038.7,67212.71,One year,DSL,Yes,No,No,Credit card,3,2,Not Churn
+CUST00200,18,1013.34,19551.26,One year,DSL,Yes,No,No,Electronic check,0,0,Not Churn
+CUST00201,55,1025.06,60601.58,One year,DSL,Yes,No,No,Electronic check,2,0,Not Churn
+CUST00202,67,1453.64,88362.57,Month-to-month,DSL,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST00203,6,1799.36,10752.67,One year,Fiber,Yes,No,Yes,Credit card,0,1,Churn
+CUST00204,52,1187.11,62806.87,Month-to-month,Fiber,No,Yes,No,Mailed check,2,0,Not Churn
+CUST00205,2,1331.87,2834.15,One year,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00206,30,988.17,32658.49,Month-to-month,DSL,Yes,No,No,Credit card,1,2,Not Churn
+CUST00207,53,948.64,50990.64,Month-to-month,DSL,Yes,No,No,Electronic check,0,0,Not Churn
+CUST00208,15,1804.74,28201.9,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,3,0,Churn
+CUST00209,8,978.27,8126.21,Two year,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00210,40,392.7,16248.09,Month-to-month,None,Yes,No,No,Bank transfer,0,3,Not Churn
+CUST00211,21,1064.83,19955.29,Two year,DSL,Yes,No,No,Electronic check,0,1,Not Churn
+CUST00212,38,1282.84,50205.27,Month-to-month,DSL,Yes,No,No,Credit card,0,0,Not Churn
+CUST00213,2,740.26,1380.03,Month-to-month,None,Yes,No,No,Bank transfer,3,2,Churn
+CUST00214,40,1420.94,62488.81,Month-to-month,Fiber,Yes,No,No,Credit card,6,0,Churn
+CUST00215,45,410.43,19457.24,Month-to-month,None,Yes,No,No,Electronic check,1,2,Churn
+CUST00216,44,1237.37,59820.78,One year,DSL,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST00217,16,1416.79,21526.56,Month-to-month,DSL,Yes,No,Yes,Bank transfer,2,2,Churn
+CUST00218,35,1531.16,47700.13,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,1,0,Not Churn
+CUST00219,23,1135.1,26167.99,One year,DSL,Yes,No,No,Electronic check,3,0,Not Churn
+CUST00220,19,1272.13,23513.25,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00221,46,1195.11,58152.83,Month-to-month,Fiber,Yes,No,No,Credit card,1,0,Not Churn
+CUST00222,70,1007.79,74042.65,Month-to-month,DSL,Yes,No,No,Credit card,3,3,Not Churn
+CUST00223,71,1928.24,122445.76,One year,Fiber,Yes,Yes,Yes,Credit card,2,0,Not Churn
+CUST00224,30,1186.36,38706.35,One year,DSL,No,Yes,Yes,Bank transfer,1,1,Not Churn
+CUST00225,31,347.08,11118.69,One year,None,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST00226,8,1504.37,12163.19,Month-to-month,DSL,Yes,No,Yes,Credit card,0,1,Churn
+CUST00227,20,1215.33,22736.31,One year,DSL,Yes,No,Yes,Mailed check,0,1,Not Churn
+CUST00228,14,950.77,14142.3,Month-to-month,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00229,28,1373.68,38957.03,Month-to-month,Fiber,Yes,No,No,Electronic check,2,0,Churn
+CUST00230,37,996.95,36045.6,Month-to-month,DSL,No,Yes,No,Bank transfer,4,0,Churn
+CUST00231,49,1232.82,56447.94,One year,DSL,Yes,No,Yes,Bank transfer,3,0,Not Churn
+CUST00232,51,573.04,28698.63,Two year,None,Yes,No,No,Bank transfer,3,1,Not Churn
+CUST00233,56,722.29,37937.35,One year,None,Yes,No,No,Mailed check,2,1,Not Churn
+CUST00234,25,1392.82,31756.03,One year,Fiber,Yes,No,No,Credit card,1,2,Not Churn
+CUST00235,13,1436.23,17168.24,Two year,DSL,Yes,No,Yes,Electronic check,2,0,Not Churn
+CUST00236,49,1608.43,72120.81,Two year,Fiber,Yes,Yes,No,Mailed check,1,0,Not Churn
+CUST00237,52,1129.21,60526.09,Month-to-month,Fiber,Yes,No,No,Credit card,2,0,Not Churn
+CUST00238,72,1323.97,98383.99,Two year,Fiber,Yes,No,No,Credit card,1,1,Not Churn
+CUST00239,41,2011.16,77035.84,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,2,0,Not Churn
+CUST00240,24,1739.82,40351.98,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,1,0,Not Churn
+CUST00241,57,,59912.02,Two year,DSL,Yes,No,No,Mailed check,5,0,Not Churn
+CUST00242,35,1431.78,54804.41,One year,DSL,Yes,Yes,No,Bank transfer,1,1,Not Churn
+CUST00243,51,1099.9,55565.12,Two year,DSL,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST00244,70,1190.91,76831.97,Month-to-month,DSL,No,No,Yes,Mailed check,1,1,Not Churn
+CUST00245,65,1778.99,104466.18,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,1,0,Not Churn
+CUST00246,63,1151.55,72187.74,Two year,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00247,42,1369.26,54962.69,Month-to-month,Fiber,Yes,No,No,Electronic check,2,1,Not Churn
+CUST00248,47,1823.69,88731.99,Two year,,Yes,Yes,Yes,Mailed check,2,0,Not Churn
+CUST00249,68,1588.57,119103.47,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST00250,2,,2770.46,Month-to-month,Fiber,Yes,Yes,No,Credit card,0,0,Churn
+CUST00251,51,1055.22,58002.8,Month-to-month,DSL,Yes,No,No,Mailed check,0,0,Not Churn
+CUST00252,18,1633.04,32028.06,Month-to-month,DSL,Yes,Yes,Yes,Credit card,2,0,Not Churn
+CUST00253,40,837.64,34331.53,Month-to-month,DSL,Yes,No,No,Credit card,3,0,Not Churn
+CUST00254,56,1119.11,59450.45,Month-to-month,Fiber,Yes,No,No,Credit card,3,0,Not Churn
+CUST00255,38,904.81,35887.26,Month-to-month,DSL,No,No,No,Electronic check,1,0,Not Churn
+CUST00256,67,1268.98,79140.38,One year,DSL,Yes,No,Yes,Mailed check,1,1,Churn
+CUST00257,11,1314.23,14402.39,Month-to-month,Fiber,Yes,No,No,Credit card,0,1,Not Churn
+CUST00258,51,1366.18,67589.49,Month-to-month,Fiber,Yes,No,No,Credit card,2,2,Churn
+CUST00259,36,1343.33,48565.1,Month-to-month,Fiber,Yes,No,No,Electronic check,1,1,Not Churn
+CUST00260,31,1241.38,42418.76,Month-to-month,DSL,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST00261,65,1364.86,81394.63,One year,DSL,Yes,Yes,No,Bank transfer,0,0,Churn
+CUST00262,20,1332.86,25129.16,One year,Fiber,Yes,No,Yes,Credit card,3,0,Not Churn
+CUST00263,7,1147.14,8907.17,One year,Fiber,Yes,Yes,No,Electronic check,4,2,Churn
+CUST00264,21,1580.91,30061.57,One year,Fiber,Yes,No,Yes,Electronic check,1,0,Churn
+CUST00265,11,1510.18,15948.05,One year,Fiber,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST00266,15,-100,20690.46,One year,DSL,Yes,No,Yes,Mailed check,0,0,Churn
+CUST00267,20,1683.58,31786.02,Two year,Fiber,Yes,No,Yes,Electronic check,2,0,Not Churn
+CUST00268,54,1655.87,87660.98,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,4,Not Churn
+CUST00269,8,1610.82,13038.78,Month-to-month,Fiber,Yes,No,Yes,Electronic check,4,1,Churn
+CUST00270,17,1249.53,22233.82,Month-to-month,DSL,Yes,Yes,No,Electronic check,2,0,Not Churn
+CUST00271,25,1197.16,30600.22,Month-to-month,Fiber,No,No,No,Bank transfer,1,0,Not Churn
+CUST00272,14,1334.09,20062.91,Month-to-month,Fiber,Yes,No,No,Bank transfer,3,0,Churn
+CUST00273,26,1627.68,45215.92,Month-to-month,Fiber,Yes,No,Yes,Credit card,3,0,Not Churn
+CUST00274,9,1333.71,12062.66,Two year,Fiber,Yes,No,No,Electronic check,4,0,Churn
+CUST00275,11,791.14,8741.22,Month-to-month,None,Yes,No,No,Credit card,1,0,Not Churn
+CUST00276,31,1519.75,47392.91,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,2,Not Churn
+CUST00277,55,710.09,39524.83,Month-to-month,None,Yes,No,No,Mailed check,1,1,Churn
+CUST00278,67,1657.09,101695.5,Two year,DSL,Yes,Yes,Yes,Credit card,1,2,Not Churn
+CUST00279,27,1114.47,27421.25,Month-to-month,DSL,Yes,No,Yes,Electronic check,3,1,Churn
+CUST00280,63,1385.75,89856.9,Month-to-month,Fiber,Yes,No,Yes,Mailed check,1,2,Churn
+CUST00281,70,1562.64,116238.57,One year,Fiber,No,Yes,Yes,Bank transfer,3,0,Not Churn
+CUST00282,7,1515.07,9712.13,Month-to-month,DSL,Yes,No,Yes,Credit card,6,0,Churn
+CUST00283,,787.66,37230.56,Month-to-month,DSL,No,No,No,Mailed check,4,0,Churn
+CUST00284,,1655.46,45082.05,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,2,Churn
+CUST00285,5,768.02,3518.09,One year,DSL,No,No,No,Mailed check,5,1,Not Churn
+CUST00286,5,1379.79,6771.84,Month-to-month,Fiber,Yes,No,No,Mailed check,1,0,Churn
+CUST00287,11,566.9,6853.23,Month-to-month,None,Yes,No,No,Credit card,1,1,Not Churn
+CUST00288,54,1359.53,72651.45,Month-to-month,Fiber,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00289,5,1312.21,6465.5,One year,Fiber,Yes,No,No,Electronic check,1,1,Not Churn
+CUST00290,70,1479.49,96419.84,Month-to-month,Fiber,Yes,No,Yes,Electronic check,2,1,Not Churn
+CUST00291,56,1681.35,103444.8,Month-to-month,DSL,Yes,Yes,Yes,Credit card,1,1,Not Churn
+CUST00292,25,1251.88,32005.35,Month-to-month,DSL,Yes,No,No,Bank transfer,1,0,Churn
+CUST00293,61,1588.45,98818.67,One year,Fiber,Yes,No,Yes,Credit card,1,1,Not Churn
+CUST00294,11,1139.32,11501.12,One year,Fiber,Yes,No,No,Electronic check,0,0,Not Churn
+CUST00295,22,1258.94,29684.02,One year,DSL,Yes,No,Yes,Bank transfer,2,1,Churn
+CUST00296,26,1640.13,40793.99,One year,Fiber,Yes,Yes,No,Electronic check,1,1,Not Churn
+CUST00297,25,1471.8,34978.16,Two year,DSL,Yes,Yes,Yes,Mailed check,1,1,Not Churn
+CUST00298,40,1384.44,60161.54,One year,DSL,Yes,No,Yes,Credit card,4,0,Churn
+CUST00299,47,1427.48,-500,Month-to-month,DSL,Yes,No,Yes,Bank transfer,4,1,Churn
+CUST00300,24,1456.92,32870.84,Month-to-month,Fiber,Yes,Yes,No,Credit card,0,0,Churn
+CUST00301,10,1375.79,13058.65,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,0,Churn
+CUST00302,67,1461.93,89702.83,Month-to-month,Fiber,Yes,No,No,Mailed check,0,0,Not Churn
+CUST00303,47,1483.71,71133.74,Month-to-month,Fiber,Yes,Yes,No,Mailed check,5,0,Churn
+CUST00304,46,1380.4,69463.39,Month-to-month,,No,No,Yes,Credit card,2,2,Churn
+CUST00305,48,1383.21,65054.81,Month-to-month,DSL,Yes,No,Yes,Credit card,0,2,Not Churn
+CUST00306,69,1507.88,101082.61,Month-to-month,Fiber,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST00307,48,701.47,30651.15,Month-to-month,DSL,No,No,No,Mailed check,3,0,Churn
+CUST00308,63,1311.35,80094.24,Month-to-month,DSL,Yes,No,Yes,Credit card,3,1,Not Churn
+CUST00309,43,1195.09,52124.0,One year,DSL,Yes,Yes,Yes,Bank transfer,0,0,Not Churn
+CUST00310,43,1354.5,52661.3,Month-to-month,,Yes,Yes,No,Bank transfer,3,1,Not Churn
+CUST00311,17,1396.37,23460.01,Two year,Fiber,Yes,Yes,No,Electronic check,0,0,Not Churn
+CUST00312,17,1471.99,26135.83,One year,DSL,Yes,No,Yes,Mailed check,2,1,Not Churn
+CUST00313,25,1501.22,39953.73,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,1,Churn
+CUST00314,4,1591.84,7037.03,Two year,DSL,Yes,Yes,Yes,Electronic check,0,1,Not Churn
+CUST00315,72,1663.71,126143.09,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,0,3,Churn
+CUST00316,60,698.51,40905.67,One year,None,Yes,No,No,Bank transfer,3,1,Not Churn
+CUST00317,13,1207.07,15400.89,Month-to-month,DSL,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00318,66,421.47,29979.92,Month-to-month,None,Yes,No,No,Mailed check,1,0,Not Churn
+CUST00319,48,848.43,41952.58,Two year,None,Yes,No,No,Electronic check,2,0,Not Churn
+CUST00320,16,1258.35,20113.52,Month-to-month,DSL,Yes,No,Yes,Mailed check,3,1,Churn
+CUST00321,72,1544.65,113521.65,One year,Fiber,Yes,No,No,Bank transfer,0,3,Not Churn
+CUST00322,22,1334.32,30523.12,Two year,DSL,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST00323,30,1000.31,,Month-to-month,DSL,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00324,39,1322.09,51375.26,Month-to-month,DSL,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00325,72,1403.89,100294.6,Month-to-month,Fiber,Yes,Yes,No,Electronic check,1,1,Not Churn
+CUST00326,39,1034.52,38628.98,Month-to-month,DSL,Yes,No,No,Mailed check,0,1,Not Churn
+CUST00327,13,1321.65,16940.4,One year,DSL,Yes,Yes,Yes,Bank transfer,3,0,Not Churn
+CUST00328,14,1673.46,,Two year,Fiber,Yes,Yes,Yes,Credit card,1,0,Not Churn
+CUST00329,26,1274.62,36730.7,Month-to-month,DSL,Yes,Yes,No,Electronic check,2,2,Not Churn
+CUST00330,66,1277.61,90755.19,Month-to-month,Fiber,Yes,No,No,Credit card,2,0,Not Churn
+CUST00331,69,1354.76,90548.47,One year,Fiber,Yes,No,Yes,Credit card,3,0,Not Churn
+CUST00332,72,1122.03,88153.91,Two year,Fiber,No,No,No,Bank transfer,0,0,Not Churn
+CUST00333,11,1398.97,15076.78,Month-to-month,Fiber,No,Yes,No,Credit card,2,0,Not Churn
+CUST00334,26,1004.57,23479.53,One year,DSL,Yes,No,No,Electronic check,2,1,Not Churn
+CUST00335,35,1460.15,51277.98,One year,Fiber,Yes,Yes,No,Mailed check,5,1,Churn
+CUST00336,42,1242.93,47389.1,Month-to-month,DSL,Yes,Yes,No,Credit card,2,0,Not Churn
+CUST00337,42,1415.92,58583.21,One year,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00338,50,1240.54,,Month-to-month,Fiber,No,No,Yes,Credit card,2,0,Not Churn
+CUST00339,14,569.05,7446.41,One year,None,Yes,No,No,Electronic check,3,0,Not Churn
+CUST00340,65,-20,106506.6,Two year,Fiber,Yes,Yes,Yes,Mailed check,0,0,Not Churn
+CUST00341,69,607.76,44696.39,Two year,None,Yes,No,No,Credit card,3,2,Not Churn
+CUST00342,52,1871.5,86839.41,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,1,0,Not Churn
+CUST00343,,1241.29,78235.12,One year,DSL,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST00344,49,879.68,44081.96,Month-to-month,DSL,Yes,No,No,Electronic check,1,1,Not Churn
+CUST00345,59,1764.58,104814.18,Month-to-month,Fiber,Yes,No,Yes,Credit card,4,0,Churn
+CUST00346,29,627.81,18380.21,Two year,None,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST00347,37,611.01,24858.24,Two year,None,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00348,21,1732.0,37882.06,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,1,3,Churn
+CUST00349,35,887.14,27855.61,One year,Fiber,No,No,No,Mailed check,4,1,Not Churn
+CUST00350,62,1229.42,75858.01,Two year,DSL,Yes,No,No,Electronic check,2,2,Not Churn
+CUST00351,35,1919.73,62270.14,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,2,2,Churn
+CUST00352,5,1551.43,7125.29,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,0,Churn
+CUST00353,14,1576.13,20494.76,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,3,1,Churn
+CUST00354,54,1165.32,66796.77,Month-to-month,DSL,No,Yes,Yes,Electronic check,0,0,Not Churn
+CUST00355,7,1490.82,10497.78,Month-to-month,Fiber,Yes,No,No,Electronic check,1,0,Churn
+CUST00356,8,1474.09,11632.93,Month-to-month,Fiber,Yes,No,No,Credit card,0,0,Churn
+CUST00357,25,662.85,17238.71,Two year,None,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST00358,66,1593.24,95388.24,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,2,1,Not Churn
+CUST00359,,1737.11,74332.56,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,4,1,Churn
+CUST00360,23,1045.98,25876.91,Month-to-month,DSL,Yes,No,No,Credit card,3,1,Not Churn
+CUST00361,65,1723.69,111229.68,Month-to-month,Fiber,Yes,No,Yes,Mailed check,2,1,Not Churn
+CUST00362,40,1268.18,46108.69,Month-to-month,Fiber,No,No,Yes,Bank transfer,1,2,Not Churn
+CUST00363,34,1303.65,42849.94,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,0,Churn
+CUST00364,7,1166.71,8083.15,Month-to-month,DSL,Yes,No,Yes,Bank transfer,4,0,Churn
+CUST00365,7,716.21,4842.51,Month-to-month,None,Yes,No,No,Electronic check,0,0,Churn
+CUST00366,70,1100.59,72081.54,Month-to-month,DSL,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST00367,23,1273.26,27502.19,One year,DSL,Yes,Yes,No,Mailed check,0,0,Churn
+CUST00368,53,1966.46,103135.09,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,3,0,Not Churn
+CUST00369,6,1189.46,6965.89,Month-to-month,Fiber,No,No,No,Credit card,0,1,Churn
+CUST00370,61,,89261.29,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,2,0,Churn
+CUST00371,35,1881.96,72472.49,One year,Fiber,Yes,Yes,Yes,Electronic check,2,2,Churn
+CUST00372,25,1593.18,36531.31,Two year,Fiber,Yes,No,Yes,Mailed check,4,1,Churn
+CUST00373,44,1301.41,54705.85,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,1,Not Churn
+CUST00374,26,1109.53,31422.57,One year,Fiber,No,No,No,Bank transfer,0,2,Churn
+CUST00375,17,1361.74,20868.29,Month-to-month,Fiber,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST00376,30,1260.22,34508.97,One year,DSL,Yes,No,Yes,,3,1,Churn
+CUST00377,63,1626.7,94714.37,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,2,0,Churn
+CUST00378,19,1373.89,27503.22,Month-to-month,DSL,Yes,Yes,No,Bank transfer,3,1,Churn
+CUST00379,33,1356.24,42344.02,Month-to-month,Fiber,Yes,No,No,Credit card,3,1,Churn
+CUST00380,39,1605.26,68895.87,One year,DSL,Yes,No,Yes,Credit card,3,1,Not Churn
+CUST00381,7,1564.28,10500.39,Month-to-month,Fiber,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST00382,19,1277.27,25414.73,Month-to-month,Fiber,Yes,No,No,Mailed check,1,0,Not Churn
+CUST00383,71,603.21,,Month-to-month,None,Yes,No,No,Credit card,2,0,Not Churn
+CUST00384,21,1245.34,28867.32,Month-to-month,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00385,40,592.4,22483.64,Two year,None,Yes,No,No,Electronic check,3,0,Not Churn
+CUST00386,61,1598.32,104777.53,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,1,1,Not Churn
+CUST00387,38,1318.7,51589.27,Month-to-month,Fiber,Yes,No,No,Bank transfer,2,1,Not Churn
+CUST00388,26,1412.75,40107.15,One year,DSL,Yes,Yes,No,Bank transfer,2,1,Churn
+CUST00389,18,1250.84,20851.05,Month-to-month,DSL,Yes,No,No,Credit card,2,1,Churn
+CUST00390,38,1432.73,54673.19,One year,Fiber,Yes,No,Yes,Bank transfer,0,1,Not Churn
+CUST00391,63,1150.83,69979.29,Month-to-month,DSL,Yes,Yes,No,Bank transfer,2,0,Not Churn
+CUST00392,40,,54578.84,One year,Fiber,Yes,No,Yes,Bank transfer,2,1,Not Churn
+CUST00393,23,1541.74,35679.49,Month-to-month,Fiber,Yes,Yes,No,Credit card,1,0,Churn
+CUST00394,60,1164.81,74663.18,Month-to-month,DSL,Yes,No,No,Electronic check,1,1,Churn
+CUST00395,4,1636.99,6966.28,Month-to-month,Fiber,Yes,No,Yes,Credit card,0,0,Churn
+CUST00396,39,1556.83,54053.24,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST00397,49,1703.48,91074.78,Month-to-month,Fiber,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00398,51,1080.03,57041.77,Month-to-month,DSL,Yes,No,No,Electronic check,3,3,Churn
+CUST00399,48,1292.86,55320.68,Month-to-month,Fiber,Yes,No,No,Credit card,1,0,Not Churn
+CUST00400,4,1968.08,7754.2,One year,Fiber,Yes,Yes,Yes,Electronic check,1,1,Churn
+CUST00401,24,1131.81,27592.78,Month-to-month,DSL,Yes,No,Yes,Bank transfer,0,1,Not Churn
+CUST00402,43,1440.9,66240.8,Two year,DSL,Yes,Yes,Yes,Bank transfer,0,0,Not Churn
+CUST00403,-1,1309.72,55472.32,One year,DSL,Yes,No,Yes,Mailed check,1,1,Not Churn
+CUST00404,3,1605.31,4860.85,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,1,2,Not Churn
+CUST00405,38,567.62,,Month-to-month,None,Yes,No,No,Bank transfer,2,1,Churn
+CUST00406,38,992.96,34805.88,Month-to-month,DSL,Yes,No,No,Bank transfer,2,1,Not Churn
+CUST00407,42,1000.09,46419.21,Month-to-month,None,Yes,No,No,Electronic check,1,1,Churn
+CUST00408,49,1158.69,57445.0,Two year,Fiber,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00409,3,1298.36,3486.19,One year,Fiber,Yes,No,No,Bank transfer,1,2,Not Churn
+CUST00410,,1495.87,62568.88,Month-to-month,DSL,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST00411,70,929.34,58620.08,Month-to-month,DSL,Yes,No,No,Electronic check,1,3,Churn
+CUST00412,59,1797.06,100417.55,Two year,Fiber,Yes,Yes,Yes,Mailed check,2,0,Not Churn
+CUST00413,40,,46612.65,Two year,DSL,Yes,Yes,No,Mailed check,1,0,Not Churn
+CUST00414,46,1515.69,63831.05,Month-to-month,Fiber,Yes,No,Yes,Credit card,3,0,Churn
+CUST00415,39,1754.09,,One year,Fiber,Yes,Yes,Yes,Mailed check,2,1,Not Churn
+CUST00416,30,1459.78,43548.54,Two year,Fiber,Yes,No,Yes,Bank transfer,2,3,Not Churn
+CUST00417,45,,44368.28,Two year,DSL,Yes,No,No,Electronic check,1,1,Not Churn
+CUST00418,57,1494.95,80254.87,One year,Fiber,No,Yes,Yes,Electronic check,2,0,Not Churn
+CUST00419,41,637.65,25809.54,Month-to-month,None,Yes,No,No,Credit card,0,1,Not Churn
+CUST00420,5,390.1,2062.08,Month-to-month,None,Yes,No,No,Credit card,4,1,Churn
+CUST00421,11,1562.61,18867.04,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,1,0,Churn
+CUST00422,18,1154.33,22542.84,Month-to-month,DSL,Yes,Yes,No,Electronic check,1,1,Churn
+CUST00423,21,1276.22,25437.4,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00424,59,1544.77,-500,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,1,Churn
+CUST00425,60,1432.07,87434.65,Two year,Fiber,Yes,No,No,Bank transfer,1,2,Churn
+CUST00426,41,1307.33,52812.61,Two year,DSL,Yes,No,Yes,Bank transfer,3,0,Churn
+CUST00427,62,300.0,18385.27,Month-to-month,None,No,No,No,Mailed check,1,2,Churn
+CUST00428,43,1064.6,46091.22,One year,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00429,2,1115.15,2331.28,Month-to-month,,Yes,Yes,No,Mailed check,3,1,Churn
+CUST00430,59,1635.96,97378.32,Month-to-month,Fiber,No,Yes,Yes,Electronic check,0,1,Not Churn
+CUST00431,60,1639.89,106530.06,One year,Fiber,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST00432,29,1092.43,34034.77,Two year,DSL,Yes,No,No,Electronic check,2,2,Not Churn
+CUST00433,25,592.75,16358.75,Two year,None,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST00434,39,1578.7,63922.76,Month-to-month,Fiber,Yes,No,Yes,Mailed check,4,0,Not Churn
+CUST00435,47,501.8,24282.39,Month-to-month,None,Yes,No,No,Credit card,2,1,Churn
+CUST00436,72,1284.94,83889.03,One year,DSL,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST00437,25,1104.57,26945.95,Month-to-month,DSL,Yes,No,No,Mailed check,2,1,Churn
+CUST00438,,1490.79,103073.34,Month-to-month,DSL,Yes,Yes,Yes,Credit card,1,0,Churn
+CUST00439,33,1139.61,35833.54,Month-to-month,DSL,Yes,Yes,No,Mailed check,2,0,Not Churn
+CUST00440,32,1271.28,37171.25,One year,DSL,Yes,Yes,No,Credit card,4,1,Churn
+CUST00441,38,1427.44,53153.09,Month-to-month,Fiber,Yes,No,No,Mailed check,0,0,Churn
+CUST00442,4,1220.17,5196.32,Month-to-month,DSL,Yes,No,Yes,Bank transfer,2,0,Churn
+CUST00443,72,1037.37,79229.9,Month-to-month,DSL,Yes,No,No,Bank transfer,0,0,Churn
+CUST00444,46,1466.55,67913.07,One year,Fiber,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00445,26,1669.25,46712.87,One year,Fiber,Yes,Yes,Yes,Credit card,1,0,Churn
+CUST00446,35,391.0,13646.0,Month-to-month,None,No,No,No,Mailed check,0,2,Not Churn
+CUST00447,55,1296.38,71727.67,Month-to-month,Fiber,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST00448,22,1604.73,31607.76,Month-to-month,Fiber,Yes,Yes,No,Credit card,0,0,Churn
+CUST00449,65,1385.82,95693.55,Month-to-month,Fiber,No,No,Yes,Electronic check,1,1,Churn
+CUST00450,41,1805.1,72740.26,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,0,0,Not Churn
+CUST00451,6,1498.45,-500,One year,DSL,Yes,Yes,Yes,Bank transfer,0,0,Not Churn
+CUST00452,22,1468.4,34946.9,One year,DSL,Yes,Yes,Yes,Mailed check,1,0,Not Churn
+CUST00453,17,1159.59,19442.55,Month-to-month,DSL,Yes,Yes,No,Electronic check,0,0,Not Churn
+CUST00454,13,1378.25,17601.32,Month-to-month,DSL,Yes,Yes,No,Credit card,2,1,Churn
+CUST00455,4,1850.96,7277.7,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,2,0,Churn
+CUST00456,72,433.75,32907.06,Month-to-month,DSL,No,No,No,Bank transfer,2,2,Not Churn
+CUST00457,41,1282.59,,Two year,DSL,Yes,Yes,No,Mailed check,2,0,Not Churn
+CUST00458,62,568.46,33616.29,One year,None,Yes,No,No,Credit card,3,0,Not Churn
+CUST00459,22,989.78,23565.99,Month-to-month,DSL,No,No,Yes,Bank transfer,0,1,Not Churn
+CUST00460,65,706.97,45472.06,Month-to-month,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00461,66,1576.22,95389.37,One year,Fiber,Yes,No,Yes,Bank transfer,0,1,Not Churn
+CUST00462,10,1402.3,14714.42,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,1,Not Churn
+CUST00463,21,959.78,22143.21,Month-to-month,DSL,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST00464,12,789.02,9522.49,Two year,None,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00465,51,836.8,42146.44,Month-to-month,DSL,No,No,No,Electronic check,1,0,Not Churn
+CUST00466,33,1420.35,44706.94,One year,Fiber,Yes,No,No,Credit card,5,2,Not Churn
+CUST00467,3,1444.77,4276.3,Month-to-month,DSL,Yes,No,Yes,Mailed check,0,0,Churn
+CUST00468,46,1203.04,,Month-to-month,DSL,Yes,No,Yes,Bank transfer,0,2,Not Churn
+CUST00469,70,921.27,61895.51,Month-to-month,DSL,Yes,No,No,Electronic check,0,2,Not Churn
+CUST00470,25,1199.34,30649.08,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,2,Churn
+CUST00471,51,871.83,43520.11,Month-to-month,DSL,No,No,No,Credit card,2,0,Churn
+CUST00472,52,1592.25,76932.36,Two year,DSL,Yes,Yes,Yes,Credit card,0,1,Not Churn
+CUST00473,26,697.48,18670.18,One year,,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00474,1,601.17,544.7,Month-to-month,None,Yes,No,No,Bank transfer,2,0,Churn
+CUST00475,65,1523.81,100814.71,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,2,2,Not Churn
+CUST00476,37,1543.26,52601.38,One year,Fiber,Yes,Yes,No,Electronic check,2,1,Not Churn
+CUST00477,38,1767.74,64081.17,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,3,0,Churn
+CUST00478,13,1537.41,19559.2,Month-to-month,Fiber,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST00479,48,,58183.64,Two year,DSL,Yes,No,No,Credit card,0,2,Not Churn
+CUST00480,56,1406.71,,One year,Fiber,Yes,Yes,No,Mailed check,1,0,Not Churn
+CUST00481,11,353.35,3497.72,Two year,None,No,No,No,Mailed check,0,1,Not Churn
+CUST00482,1,1723.04,1583.18,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,3,0,Churn
+CUST00483,18,1531.78,29664.01,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,3,1,Not Churn
+CUST00484,58,1060.71,65117.83,Month-to-month,DSL,Yes,Yes,No,,0,0,Not Churn
+CUST00485,15,1414.38,20470.17,Month-to-month,Fiber,Yes,No,Yes,Credit card,3,1,Churn
+CUST00486,54,672.84,34589.88,Two year,None,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST00487,18,1341.86,21633.83,One year,DSL,Yes,No,Yes,Electronic check,5,0,Churn
+CUST00488,53,1255.71,63538.41,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00489,36,1636.29,59786.59,One year,DSL,Yes,Yes,Yes,Bank transfer,1,0,Churn
+CUST00490,16,1653.21,24396.81,Month-to-month,Fiber,Yes,No,Yes,Credit card,2,0,Churn
+CUST00491,5,970.5,4535.27,Month-to-month,,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST00492,59,300.0,17812.01,Month-to-month,None,No,No,No,Bank transfer,4,0,Not Churn
+CUST00493,30,750.37,20275.9,Month-to-month,None,Yes,No,No,Mailed check,0,1,Not Churn
+CUST00494,37,982.08,33670.81,Month-to-month,DSL,No,No,Yes,Credit card,1,0,Not Churn
+CUST00495,39,744.15,28707.53,Two year,None,Yes,No,No,Electronic check,0,0,Not Churn
+CUST00496,15,1405.89,19328.76,One year,Fiber,Yes,No,No,Electronic check,2,0,Churn
+CUST00497,25,1550.17,38533.0,Two year,Fiber,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST00498,32,1593.29,53151.85,Two year,Fiber,Yes,No,No,Bank transfer,0,2,Not Churn
+CUST00499,71,,38692.3,Month-to-month,None,Yes,No,No,Credit card,3,0,Not Churn
+CUST00500,61,1680.65,93801.2,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,3,1,Not Churn
+CUST00501,33,1023.39,35072.84,Month-to-month,DSL,Yes,Yes,No,Electronic check,1,1,Churn
+CUST00502,52,1238.65,69426.84,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,0,Churn
+CUST00503,15,1464.11,23630.61,Two year,Fiber,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST00504,18,461.71,7884.74,One year,None,Yes,No,No,Mailed check,0,0,Not Churn
+CUST00505,32,1175.82,39792.28,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00506,33,342.85,11696.06,Month-to-month,None,Yes,No,No,Bank transfer,1,1,Not Churn
+CUST00507,67,1109.73,77103.18,Month-to-month,DSL,Yes,Yes,No,Bank transfer,1,0,Not Churn
+CUST00508,36,1527.81,52232.35,One year,DSL,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST00509,23,1847.3,46338.68,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,2,2,Churn
+CUST00510,27,1355.23,37903.07,Two year,Fiber,Yes,Yes,No,,1,0,Not Churn
+CUST00511,10,1506.86,15512.65,Two year,DSL,Yes,No,Yes,Mailed check,3,2,Churn
+CUST00512,4,1116.72,4673.88,Month-to-month,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00513,10,958.2,9796.71,Month-to-month,DSL,No,No,Yes,Bank transfer,2,0,Churn
+CUST00514,18,1391.07,26166.77,Month-to-month,DSL,Yes,Yes,No,Electronic check,1,0,Churn
+CUST00515,1,1451.21,1451.15,Month-to-month,Fiber,Yes,No,No,Bank transfer,0,1,Churn
+CUST00516,45,,63618.14,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,1,Not Churn
+CUST00517,30,1102.39,34076.0,Two year,DSL,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00518,58,1094.33,69154.11,One year,DSL,Yes,No,No,Bank transfer,1,1,Not Churn
+CUST00519,29,1190.18,35764.5,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00520,47,1267.67,58390.29,Two year,Fiber,No,No,Yes,Bank transfer,0,0,Not Churn
+CUST00521,37,1291.0,42737.81,Month-to-month,DSL,Yes,No,Yes,Bank transfer,0,1,Not Churn
+CUST00522,33,1076.19,31868.88,One year,Fiber,No,No,No,Electronic check,0,0,Not Churn
+CUST00523,42,1214.55,56392.2,Month-to-month,DSL,Yes,No,No,Mailed check,3,0,Churn
+CUST00524,6,1924.67,11734.3,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,2,0,Not Churn
+CUST00525,71,1369.16,102677.01,Two year,Fiber,Yes,No,No,Mailed check,2,0,Not Churn
+CUST00526,38,1227.09,44763.95,Month-to-month,Fiber,Yes,No,No,Bank transfer,0,2,Not Churn
+CUST00527,34,1496.4,54516.27,Month-to-month,Fiber,Yes,Yes,No,Electronic check,0,1,Not Churn
+CUST00528,10,1203.61,12003.5,One year,Fiber,Yes,No,No,Credit card,1,0,Not Churn
+CUST00529,16,1210.58,19258.91,One year,DSL,Yes,No,Yes,Electronic check,5,2,Churn
+CUST00530,19,566.61,10911.36,Month-to-month,None,Yes,No,No,Mailed check,2,0,Churn
+CUST00531,5,1233.81,6690.13,Month-to-month,DSL,Yes,Yes,No,Bank transfer,0,0,Not Churn
+CUST00532,37,,40073.27,One year,DSL,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00533,14,1488.1,18809.75,Month-to-month,Fiber,Yes,No,Yes,Electronic check,2,0,Churn
+CUST00534,70,1378.46,101595.29,Month-to-month,Fiber,Yes,No,No,Electronic check,1,0,Churn
+CUST00535,52,1198.44,62012.58,One year,DSL,Yes,Yes,No,Mailed check,1,1,Not Churn
+CUST00536,58,-100,70067.39,Two year,DSL,No,No,Yes,Credit card,1,3,Not Churn
+CUST00537,50,300.0,15619.73,Month-to-month,None,No,No,No,Mailed check,2,1,Not Churn
+CUST00538,1,1540.89,1432.29,Month-to-month,DSL,Yes,No,Yes,Credit card,2,0,Churn
+CUST00539,64,1480.24,86815.52,Month-to-month,Fiber,No,Yes,Yes,Bank transfer,2,1,Not Churn
+CUST00540,60,1631.96,98109.22,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,4,0,Not Churn
+CUST00541,55,1431.22,80852.94,One year,DSL,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST00542,27,888.27,23802.66,Month-to-month,DSL,No,Yes,No,Bank transfer,1,0,Not Churn
+CUST00543,35,563.66,21234.91,Month-to-month,None,Yes,No,No,Credit card,0,0,Not Churn
+CUST00544,67,1534.97,,Month-to-month,Fiber,Yes,No,Yes,Electronic check,0,0,Not Churn
+CUST00545,56,1270.54,71676.95,Month-to-month,DSL,Yes,No,Yes,Bank transfer,2,0,Churn
+CUST00546,49,1665.24,76739.94,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,0,Churn
+CUST00547,55,1545.65,84666.75,Two year,Fiber,Yes,Yes,No,Bank transfer,2,0,Not Churn
+CUST00548,65,1565.43,111687.89,One year,Fiber,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00549,15,1379.67,22342.34,Month-to-month,DSL,Yes,Yes,No,Bank transfer,1,2,Not Churn
+CUST00550,30,1680.76,51358.54,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,0,1,Not Churn
+CUST00551,32,1234.31,36845.36,Month-to-month,Fiber,Yes,No,No,Credit card,1,2,Churn
+CUST00552,67,1188.48,84145.81,Month-to-month,DSL,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST00553,18,1657.65,30399.37,One year,Fiber,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST00554,64,1559.51,95806.8,Two year,Fiber,Yes,Yes,No,Credit card,1,2,Not Churn
+CUST00555,65,,86533.56,Month-to-month,DSL,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST00556,42,1703.15,68289.14,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,1,0,Not Churn
+CUST00557,28,1221.06,32258.58,Month-to-month,DSL,Yes,Yes,No,,1,0,Not Churn
+CUST00558,31,1137.1,36037.87,One year,DSL,Yes,Yes,No,Mailed check,3,0,Not Churn
+CUST00559,67,1312.75,95647.5,Month-to-month,Fiber,No,Yes,No,Bank transfer,1,1,Not Churn
+CUST00560,5,1725.31,,One year,Fiber,Yes,No,Yes,Electronic check,3,2,Churn
+CUST00561,33,,50407.66,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,1,Not Churn
+CUST00562,67,1490.57,110473.95,Month-to-month,Fiber,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST00563,43,1312.45,54612.64,Month-to-month,DSL,Yes,No,Yes,Mailed check,2,1,Not Churn
+CUST00564,66,1481.67,102520.93,Month-to-month,Fiber,Yes,No,Yes,Electronic check,0,1,Not Churn
+CUST00565,62,990.4,58518.02,One year,DSL,Yes,No,No,Credit card,1,1,Not Churn
+CUST00566,6,1218.48,6629.73,Month-to-month,DSL,Yes,No,No,Electronic check,1,1,Churn
+CUST00567,27,1005.97,24217.55,Two year,DSL,Yes,No,Yes,Mailed check,3,0,Not Churn
+CUST00568,71,1404.71,91798.3,One year,DSL,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST00569,35,1894.9,72961.79,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,0,3,Churn
+CUST00570,68,755.24,48752.31,Two year,None,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00571,57,1555.72,86187.29,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST00572,64,1844.89,120702.43,Two year,Fiber,Yes,Yes,Yes,Mailed check,2,0,Not Churn
+CUST00573,45,1415.66,59949.04,Two year,DSL,Yes,Yes,Yes,Credit card,5,1,Churn
+CUST00574,41,1896.9,76450.51,Month-to-month,Fiber,Yes,Yes,Yes,,4,1,Churn
+CUST00575,12,1607.56,19822.42,One year,Fiber,Yes,No,Yes,Bank transfer,1,2,Not Churn
+CUST00576,45,1339.3,64614.57,Month-to-month,,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST00577,36,624.68,21813.87,Month-to-month,None,Yes,No,No,Credit card,0,1,Not Churn
+CUST00578,65,1610.53,105097.39,Month-to-month,Fiber,Yes,No,Yes,Credit card,3,1,Not Churn
+CUST00579,33,1071.31,38767.76,Month-to-month,DSL,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST00580,60,1571.45,102824.23,Month-to-month,Fiber,Yes,Yes,No,Credit card,0,0,Not Churn
+CUST00581,72,1032.97,72275.34,Month-to-month,Fiber,No,No,No,Electronic check,1,1,Churn
+CUST00582,48,-20,58059.69,One year,DSL,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST00583,10,1355.26,13802.51,Two year,Fiber,Yes,Yes,No,,2,0,Not Churn
+CUST00584,22,1201.96,26297.47,One year,DSL,Yes,No,No,Mailed check,2,0,Not Churn
+CUST00585,39,1070.19,,Month-to-month,DSL,No,Yes,No,Electronic check,2,0,Not Churn
+CUST00586,52,1479.09,69280.55,Two year,Fiber,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00587,11,1141.69,13619.84,Month-to-month,Fiber,No,No,No,Bank transfer,3,0,Churn
+CUST00588,27,1245.1,31606.57,Month-to-month,Fiber,Yes,No,No,Credit card,3,2,Churn
+CUST00589,18,606.37,11935.11,Two year,None,Yes,No,No,Bank transfer,4,0,Not Churn
+CUST00590,4,1756.83,6724.77,One year,Fiber,Yes,Yes,Yes,Bank transfer,5,0,Churn
+CUST00591,45,1302.33,54450.3,One year,DSL,Yes,Yes,No,,0,0,Not Churn
+CUST00592,16,1445.99,20941.16,One year,Fiber,Yes,No,Yes,Mailed check,1,1,Not Churn
+CUST00593,17,1454.11,22997.17,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,2,1,Churn
+CUST00594,17,1252.01,21241.17,Two year,Fiber,Yes,No,No,Credit card,4,1,Not Churn
+CUST00595,53,1316.65,71963.2,Month-to-month,Fiber,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00596,57,1377.14,78622.84,Month-to-month,DSL,Yes,No,Yes,Credit card,2,0,Churn
+CUST00597,31,1157.73,35497.57,Two year,Fiber,Yes,No,No,Mailed check,0,2,Not Churn
+CUST00598,30,1259.58,34161.12,Month-to-month,DSL,Yes,Yes,No,Bank transfer,2,1,Not Churn
+CUST00599,43,951.46,45188.1,Month-to-month,DSL,Yes,No,No,Electronic check,3,5,Churn
+CUST00600,,1070.36,39557.74,Month-to-month,DSL,No,Yes,No,Electronic check,3,1,Not Churn
+CUST00601,61,1531.65,99262.36,Two year,Fiber,Yes,No,Yes,Mailed check,3,0,Not Churn
+CUST00602,13,1538.25,20184.61,Two year,DSL,Yes,No,Yes,Credit card,3,0,Not Churn
+CUST00603,48,1601.36,84451.3,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,1,1,Not Churn
+CUST00604,22,621.35,13554.33,Two year,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00605,28,1261.95,36316.31,One year,DSL,No,Yes,Yes,Electronic check,0,2,Not Churn
+CUST00606,63,1711.34,109306.52,One year,Fiber,Yes,No,Yes,,1,1,Not Churn
+CUST00607,59,559.98,33628.82,One year,None,Yes,No,No,Credit card,0,1,Not Churn
+CUST00608,19,1504.0,27664.59,One year,Fiber,Yes,No,Yes,Electronic check,3,0,Not Churn
+CUST00609,34,1482.45,55095.41,Two year,DSL,Yes,Yes,Yes,Credit card,2,0,Not Churn
+CUST00610,30,1521.26,45627.3,One year,,Yes,No,Yes,Mailed check,0,1,Not Churn
+CUST00611,1,1720.9,1857.11,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,3,0,Churn
+CUST00612,24,1571.36,35666.16,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,2,1,Not Churn
+CUST00613,55,1079.88,64398.33,Two year,DSL,Yes,No,No,Credit card,0,0,Not Churn
+CUST00614,26,1471.85,36285.78,Two year,Fiber,Yes,No,Yes,Mailed check,3,0,Churn
+CUST00615,24,1715.08,38152.24,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST00616,3,1278.33,3956.37,Month-to-month,Fiber,No,No,Yes,Credit card,1,2,Churn
+CUST00617,45,1053.73,51948.79,One year,DSL,Yes,No,No,Credit card,1,0,Not Churn
+CUST00618,45,1861.02,78913.39,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,2,0,Churn
+CUST00619,66,1289.13,86722.48,One year,,Yes,No,No,Electronic check,2,1,Not Churn
+CUST00620,1,1273.3,1249.88,One year,DSL,Yes,No,Yes,Mailed check,2,0,Not Churn
+CUST00621,5,1487.09,8045.71,Month-to-month,Fiber,Yes,No,Yes,Mailed check,0,0,Not Churn
+CUST00622,10,1580.17,14972.0,Two year,Fiber,Yes,Yes,No,Credit card,2,1,Not Churn
+CUST00623,7,1596.5,,Two year,DSL,Yes,Yes,Yes,Credit card,3,0,Not Churn
+CUST00624,56,1069.13,64056.39,Month-to-month,DSL,Yes,Yes,No,Credit card,2,1,Not Churn
+CUST00625,68,1474.98,92972.3,Month-to-month,Fiber,Yes,No,No,Credit card,4,0,Not Churn
+CUST00626,20,538.37,11780.04,Two year,None,Yes,No,No,Bank transfer,3,1,Churn
+CUST00627,18,1519.41,29770.73,Month-to-month,Fiber,Yes,No,No,Mailed check,0,0,Not Churn
+CUST00628,9,1277.03,10278.39,Two year,DSL,Yes,No,Yes,Bank transfer,1,1,Not Churn
+CUST00629,2,1543.49,3084.07,Month-to-month,Fiber,Yes,No,Yes,Mailed check,2,1,Churn
+CUST00630,50,1168.71,57085.87,One year,DSL,Yes,Yes,No,Bank transfer,1,1,Not Churn
+CUST00631,42,1306.12,49110.91,Month-to-month,DSL,Yes,Yes,No,Credit card,2,0,Churn
+CUST00632,66,1441.03,97140.22,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,0,Churn
+CUST00633,34,1297.59,47653.83,Month-to-month,DSL,Yes,No,Yes,Credit card,1,3,Churn
+CUST00634,14,1217.49,16578.23,Month-to-month,Fiber,Yes,No,No,Electronic check,2,0,Churn
+CUST00635,10,1280.79,12781.42,Month-to-month,DSL,Yes,No,No,Electronic check,2,2,Not Churn
+CUST00636,34,1497.5,54106.9,Two year,Fiber,Yes,No,Yes,Credit card,0,1,Not Churn
+CUST00637,18,1094.01,19422.82,Month-to-month,Fiber,No,No,No,Electronic check,1,1,Churn
+CUST00638,3,1480.42,,Two year,Fiber,Yes,No,No,Credit card,4,1,Not Churn
+CUST00639,39,547.11,22721.37,Month-to-month,None,Yes,No,No,Credit card,2,0,Churn
+CUST00640,51,1473.78,71490.2,One year,Fiber,Yes,Yes,No,Credit card,3,1,Not Churn
+CUST00641,6,1365.72,8052.23,One year,DSL,Yes,Yes,No,Electronic check,2,2,Churn
+CUST00642,33,978.18,34094.79,One year,None,Yes,No,No,Mailed check,1,0,Not Churn
+CUST00643,8,1779.82,13816.89,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,2,0,Churn
+CUST00644,48,1295.53,56291.17,Month-to-month,DSL,Yes,No,Yes,Mailed check,2,0,Not Churn
+CUST00645,70,941.77,72675.87,Two year,DSL,Yes,No,No,Bank transfer,2,1,Not Churn
+CUST00646,67,745.25,53833.52,Two year,None,Yes,No,No,Credit card,2,1,Not Churn
+CUST00647,27,1591.45,41311.84,One year,Fiber,Yes,No,Yes,Bank transfer,2,0,Churn
+CUST00648,6,1118.32,6876.13,Month-to-month,DSL,No,Yes,Yes,Credit card,1,0,Churn
+CUST00649,36,1446.96,55017.16,Month-to-month,Fiber,No,No,Yes,Electronic check,2,0,Churn
+CUST00650,61,1312.83,82801.49,Month-to-month,Fiber,Yes,No,No,Mailed check,3,0,Not Churn
+CUST00651,20,1361.69,24545.47,Two year,DSL,Yes,Yes,No,Mailed check,5,1,Churn
+CUST00652,67,1106.73,73361.49,Month-to-month,DSL,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST00653,30,1815.68,56307.46,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST00654,64,1092.63,,Month-to-month,DSL,Yes,No,No,Credit card,0,1,Not Churn
+CUST00655,5,601.34,3170.94,One year,None,Yes,No,No,Electronic check,1,1,Not Churn
+CUST00656,19,1679.43,33282.46,One year,Fiber,Yes,Yes,Yes,Credit card,2,1,Churn
+CUST00657,58,1564.01,91921.33,Month-to-month,Fiber,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST00658,56,1532.64,84882.09,One year,Fiber,Yes,No,Yes,Electronic check,2,1,Not Churn
+CUST00659,8,1062.78,7965.12,One year,Fiber,No,No,No,Bank transfer,3,1,Churn
+CUST00660,12,1184.97,14450.81,Month-to-month,DSL,Yes,No,Yes,Mailed check,3,0,Not Churn
+CUST00661,54,1618.85,95673.01,Two year,Fiber,Yes,No,Yes,Bank transfer,0,3,Churn
+CUST00662,3,1322.06,3705.81,Two year,Fiber,Yes,No,No,Electronic check,1,1,Not Churn
+CUST00663,26,1439.49,35436.04,Two year,DSL,Yes,No,Yes,Mailed check,2,0,Not Churn
+CUST00664,30,1118.39,31806.88,Month-to-month,Fiber,Yes,No,No,Bank transfer,5,0,Not Churn
+CUST00665,63,705.13,41585.93,Month-to-month,None,Yes,No,No,Credit card,3,1,Churn
+CUST00666,67,1737.41,118691.55,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,1,1,Not Churn
+CUST00667,45,1140.74,53975.56,One year,Fiber,No,Yes,No,Bank transfer,2,1,Not Churn
+CUST00668,18,1440.99,27124.17,Month-to-month,Fiber,Yes,Yes,No,Credit card,1,0,Churn
+CUST00669,63,1458.53,83019.89,Two year,Fiber,Yes,No,No,Mailed check,3,0,Not Churn
+CUST00670,64,1021.15,71499.31,One year,DSL,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00671,41,844.42,31370.19,One year,None,Yes,No,No,Electronic check,2,0,Not Churn
+CUST00672,49,716.99,37962.81,Month-to-month,None,Yes,No,No,Bank transfer,3,1,Churn
+CUST00673,56,1129.2,60389.68,Two year,DSL,Yes,No,No,Mailed check,2,1,Not Churn
+CUST00674,50,1517.66,71740.82,Month-to-month,Fiber,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST00675,60,1491.59,89895.41,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST00676,67,1716.41,123621.02,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,3,3,Not Churn
+CUST00677,24,1575.95,38936.1,Month-to-month,Fiber,Yes,No,No,Mailed check,1,0,Not Churn
+CUST00678,5,1427.01,7698.78,Month-to-month,DSL,Yes,No,Yes,Credit card,2,0,Churn
+CUST00679,62,1720.07,113690.59,One year,Fiber,Yes,Yes,Yes,Bank transfer,1,0,Not Churn
+CUST00680,5,1328.51,7243.69,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,2,Churn
+CUST00681,49,1638.51,85709.94,One year,Fiber,Yes,Yes,Yes,Mailed check,0,1,Not Churn
+CUST00682,67,699.43,46712.95,One year,None,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00683,37,1481.36,,Two year,Fiber,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00684,13,781.24,9859.2,Month-to-month,None,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST00685,12,1233.14,15041.5,Month-to-month,Fiber,Yes,No,No,Mailed check,1,0,Churn
+CUST00686,62,545.11,32276.64,One year,None,Yes,No,No,Electronic check,0,0,Not Churn
+CUST00687,45,1659.32,79793.3,Month-to-month,Fiber,Yes,No,Yes,Electronic check,1,1,Not Churn
+CUST00688,12,1154.39,15103.9,Month-to-month,DSL,Yes,Yes,No,Mailed check,2,1,Churn
+CUST00689,56,1900.89,109788.94,One year,Fiber,Yes,Yes,Yes,Mailed check,2,0,Not Churn
+CUST00690,53,1505.21,85094.95,Month-to-month,DSL,Yes,No,Yes,Electronic check,0,0,Not Churn
+CUST00691,62,1290.72,82360.42,Two year,Fiber,Yes,No,No,Electronic check,4,1,Not Churn
+CUST00692,34,1848.4,65888.57,Two year,Fiber,Yes,Yes,Yes,Bank transfer,4,1,Not Churn
+CUST00693,62,1405.76,,Two year,Fiber,Yes,No,No,Credit card,1,1,Not Churn
+CUST00694,16,1862.27,28977.04,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,2,1,Churn
+CUST00695,69,1565.43,99391.76,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,1,Not Churn
+CUST00696,63,1340.48,88933.51,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,1,1,Not Churn
+CUST00697,10,1682.67,15987.25,Month-to-month,Fiber,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST00698,71,1187.43,83056.58,Month-to-month,DSL,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST00699,42,1077.9,41678.37,One year,DSL,No,Yes,Yes,Bank transfer,1,1,Not Churn
+CUST00700,67,1260.8,81523.55,Month-to-month,Fiber,Yes,Yes,No,Credit card,3,0,Not Churn
+CUST00701,36,1447.85,49248.45,Month-to-month,DSL,Yes,No,Yes,Mailed check,2,1,Churn
+CUST00702,24,1669.62,43486.33,One year,Fiber,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST00703,14,1590.69,22707.24,Month-to-month,Fiber,Yes,No,Yes,Mailed check,1,2,Churn
+CUST00704,42,1220.37,55471.63,Month-to-month,Fiber,Yes,No,No,Mailed check,0,2,Not Churn
+CUST00705,71,1687.9,126630.55,Month-to-month,Fiber,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST00706,62,1406.91,83398.75,Two year,DSL,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST00707,18,716.31,14052.56,Month-to-month,None,Yes,No,No,,1,0,Not Churn
+CUST00708,12,802.4,9588.21,Month-to-month,DSL,No,No,No,Credit card,2,0,Churn
+CUST00709,44,1404.01,65940.45,One year,Fiber,Yes,No,No,Mailed check,2,0,Not Churn
+CUST00710,43,1579.51,70492.93,Two year,Fiber,Yes,Yes,No,Mailed check,3,0,Not Churn
+CUST00711,41,708.71,29666.61,Month-to-month,None,Yes,No,No,Credit card,3,0,Not Churn
+CUST00712,52,1414.28,79921.11,Two year,Fiber,Yes,No,No,Mailed check,0,2,Not Churn
+CUST00713,-5,1435.28,87780.53,One year,Fiber,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST00714,64,1135.48,80481.51,One year,DSL,Yes,No,No,Mailed check,3,1,Not Churn
+CUST00715,53,334.07,19410.04,Month-to-month,None,No,No,No,Bank transfer,4,1,Not Churn
+CUST00716,67,1808.17,107836.59,One year,Fiber,Yes,Yes,Yes,Bank transfer,0,1,Not Churn
+CUST00717,9,1599.77,15830.97,One year,DSL,Yes,Yes,Yes,Credit card,3,1,Churn
+CUST00718,39,,60478.37,Two year,Fiber,Yes,Yes,Yes,Bank transfer,0,0,Churn
+CUST00719,23,1693.9,38957.83,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,1,Not Churn
+CUST00720,28,855.68,26264.95,Month-to-month,DSL,No,Yes,No,Electronic check,0,0,Not Churn
+CUST00721,37,650.98,23258.25,One year,None,Yes,No,No,Credit card,2,0,Not Churn
+CUST00722,19,658.41,12068.97,Month-to-month,DSL,No,No,No,Electronic check,1,2,Not Churn
+CUST00723,3,1323.82,3736.65,Two year,Fiber,Yes,Yes,No,Electronic check,1,1,Not Churn
+CUST00724,47,1218.57,59592.09,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,1,Churn
+CUST00725,48,1734.55,88189.34,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,2,1,Not Churn
+CUST00726,7,1102.11,7436.06,Month-to-month,DSL,No,No,Yes,Electronic check,3,0,Not Churn
+CUST00727,24,1556.29,34418.67,Month-to-month,Fiber,No,Yes,Yes,Bank transfer,3,1,Not Churn
+CUST00728,53,1265.01,69024.54,Two year,DSL,Yes,No,No,Bank transfer,3,1,Not Churn
+CUST00729,14,1317.83,-500,Two year,Fiber,Yes,No,No,Mailed check,1,1,Not Churn
+CUST00730,43,1545.02,61956.83,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,3,1,Churn
+CUST00731,-1,1344.89,20871.13,Month-to-month,Fiber,Yes,No,No,Electronic check,0,0,Not Churn
+CUST00732,,756.94,6710.0,Two year,None,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST00733,38,1524.54,57203.81,Month-to-month,Fiber,Yes,Yes,No,Credit card,0,0,Churn
+CUST00734,11,1241.76,13891.5,One year,DSL,Yes,No,Yes,Bank transfer,4,2,Churn
+CUST00735,4,1700.13,6657.67,Month-to-month,Fiber,Yes,No,Yes,Credit card,3,2,Churn
+CUST00736,38,1717.59,64003.13,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,2,1,Churn
+CUST00737,58,1069.29,63512.07,Month-to-month,DSL,Yes,Yes,No,Credit card,2,1,Not Churn
+CUST00738,4,1312.74,5457.29,Two year,Fiber,Yes,No,No,Bank transfer,1,0,Churn
+CUST00739,2,994.42,1807.38,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,0,Churn
+CUST00740,13,1175.84,16371.5,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,0,Churn
+CUST00741,,1846.36,81575.65,One year,Fiber,Yes,Yes,Yes,Credit card,1,1,Not Churn
+CUST00742,63,1654.28,93397.62,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,0,0,Not Churn
+CUST00743,54,622.18,35961.06,Month-to-month,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00744,47,1108.52,54437.08,One year,DSL,Yes,No,No,Credit card,1,0,Not Churn
+CUST00745,52,1184.14,57537.13,Month-to-month,DSL,Yes,No,Yes,Mailed check,4,0,Churn
+CUST00746,64,1377.45,95256.82,One year,DSL,Yes,Yes,Yes,Credit card,3,0,Not Churn
+CUST00747,17,1340.8,20474.08,Two year,Fiber,Yes,Yes,No,Credit card,2,0,Not Churn
+CUST00748,36,1890.04,61250.03,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST00749,4,1164.16,5055.46,Month-to-month,Fiber,No,Yes,No,Mailed check,1,0,Not Churn
+CUST00750,69,1385.04,96589.66,One year,DSL,Yes,Yes,Yes,Electronic check,0,1,Not Churn
+CUST00751,50,478.77,24300.9,Two year,None,Yes,No,No,Credit card,1,0,Not Churn
+CUST00752,51,1549.32,79114.79,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,1,2,Churn
+CUST00753,32,1674.4,50782.95,One year,Fiber,Yes,Yes,Yes,Bank transfer,2,0,Not Churn
+CUST00754,26,,42743.42,Two year,DSL,Yes,Yes,Yes,Credit card,0,1,Not Churn
+CUST00755,59,1232.02,70496.94,Month-to-month,DSL,Yes,No,Yes,Bank transfer,0,0,Churn
+CUST00756,21,1206.63,27653.04,One year,DSL,Yes,No,Yes,Mailed check,4,0,Churn
+CUST00757,51,1228.95,,Month-to-month,Fiber,Yes,No,No,Credit card,0,0,Not Churn
+CUST00758,52,731.21,33851.29,Two year,None,Yes,No,No,Mailed check,2,0,Not Churn
+CUST00759,58,1262.67,65461.09,Two year,DSL,Yes,Yes,No,Electronic check,2,1,Not Churn
+CUST00760,48,1645.1,81664.68,Month-to-month,Fiber,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST00761,51,1196.48,61603.4,Month-to-month,Fiber,Yes,No,No,Mailed check,2,1,Not Churn
+CUST00762,71,1282.96,96309.93,Month-to-month,Fiber,Yes,No,No,Electronic check,2,0,Churn
+CUST00763,63,1512.81,100092.07,One year,Fiber,Yes,Yes,No,Credit card,1,1,Not Churn
+CUST00764,48,1160.91,53133.44,Month-to-month,DSL,Yes,No,Yes,Mailed check,3,0,Not Churn
+CUST00765,5,1212.19,6441.42,Month-to-month,Fiber,Yes,No,No,Credit card,1,1,Churn
+CUST00766,17,1242.92,21442.28,Two year,DSL,Yes,No,Yes,Mailed check,1,1,Not Churn
+CUST00767,33,1743.26,60687.2,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,0,0,Churn
+CUST00768,48,1490.32,68308.17,One year,DSL,Yes,Yes,Yes,Mailed check,3,0,Not Churn
+CUST00769,57,1166.73,73097.12,Two year,DSL,Yes,No,No,Bank transfer,5,1,Not Churn
+CUST00770,5,636.57,3066.3,One year,None,Yes,No,No,Electronic check,1,1,Not Churn
+CUST00771,52,,65529.9,Month-to-month,Fiber,Yes,No,No,Credit card,0,0,Not Churn
+CUST00772,30,1837.86,58413.47,Month-to-month,,Yes,Yes,Yes,Credit card,3,0,Churn
+CUST00773,1,1606.72,1567.09,Two year,Fiber,Yes,No,Yes,Bank transfer,3,0,Churn
+CUST00774,60,1436.5,77462.0,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,1,1,Not Churn
+CUST00775,30,1207.84,36560.61,Month-to-month,Fiber,No,No,No,Mailed check,0,1,Churn
+CUST00776,42,,55727.71,One year,DSL,Yes,Yes,No,Electronic check,1,1,Churn
+CUST00777,68,1326.23,90194.58,Month-to-month,DSL,Yes,Yes,No,Bank transfer,1,0,Not Churn
+CUST00778,49,1963.79,96923.2,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,2,1,Churn
+CUST00779,14,,17981.78,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00780,2,1549.04,3227.54,One year,Fiber,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST00781,10,1380.75,15254.0,Month-to-month,DSL,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST00782,52,705.08,32670.94,Month-to-month,None,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST00783,45,1677.63,76853.19,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,4,1,Churn
+CUST00784,23,1342.28,32204.03,Month-to-month,Fiber,Yes,Yes,No,Credit card,2,2,Churn
+CUST00785,65,1427.12,100248.1,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,0,Churn
+CUST00786,69,1193.88,86106.98,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00787,45,833.47,37765.91,One year,None,Yes,No,No,Electronic check,4,0,Not Churn
+CUST00788,32,491.95,16392.57,One year,None,Yes,No,No,Credit card,2,0,Not Churn
+CUST00789,7,1692.67,12344.87,Two year,Fiber,Yes,No,Yes,Electronic check,1,1,Churn
+CUST00790,13,1563.91,19838.47,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,1,1,Churn
+CUST00791,34,1236.11,37419.47,Month-to-month,Fiber,Yes,No,No,Bank transfer,2,2,Churn
+CUST00792,56,1196.82,59723.98,Month-to-month,DSL,Yes,No,Yes,Mailed check,0,1,Not Churn
+CUST00793,2,1237.54,2290.69,One year,DSL,No,Yes,Yes,Mailed check,1,1,Not Churn
+CUST00794,10,1219.29,12054.87,Two year,DSL,Yes,Yes,No,Credit card,6,1,Not Churn
+CUST00795,67,659.68,42805.49,Month-to-month,,Yes,No,No,Bank transfer,1,2,Churn
+CUST00796,31,1336.11,,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,2,Churn
+CUST00797,45,1452.13,59307.89,One year,DSL,Yes,No,Yes,Credit card,2,1,Not Churn
+CUST00798,26,1272.53,31881.37,One year,Fiber,Yes,No,No,Electronic check,2,0,Churn
+CUST00799,24,1482.16,35185.69,Unknown,Fiber,Yes,No,Yes,Bank transfer,0,1,Not Churn
+CUST00800,59,1511.69,83456.63,One year,Fiber,Yes,No,Yes,Mailed check,0,0,Not Churn
+CUST00801,25,1677.16,40056.17,Month-to-month,Fiber,Yes,No,Yes,Mailed check,1,2,Churn
+CUST00802,13,1339.18,19174.76,Two year,DSL,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00803,39,1553.16,58814.42,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,1,Not Churn
+CUST00804,13,1384.39,19546.74,Month-to-month,Fiber,Yes,No,No,Bank transfer,3,2,Churn
+CUST00805,62,1755.15,112900.69,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,0,1,Not Churn
+CUST00806,14,1516.65,,One year,DSL,Yes,Yes,Yes,Credit card,1,1,Not Churn
+CUST00807,31,1163.3,37093.84,Two year,DSL,No,No,Yes,Mailed check,3,0,Not Churn
+CUST00808,27,-20,45393.43,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,0,Churn
+CUST00809,22,1607.76,34617.31,Month-to-month,Fiber,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST00810,34,1721.17,54216.25,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,0,1,Churn
+CUST00811,37,1748.12,66260.4,One year,DSL,Yes,Yes,Yes,Electronic check,1,0,Not Churn
+CUST00812,43,1322.45,52171.65,Month-to-month,Fiber,Yes,No,No,Credit card,0,0,Not Churn
+CUST00813,,1220.07,62622.02,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,4,0,Not Churn
+CUST00814,39,1550.1,65555.16,One year,Fiber,Yes,No,Yes,,2,2,Churn
+CUST00815,1,1508.35,1449.4,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,4,0,Churn
+CUST00816,41,1446.03,64424.52,Month-to-month,DSL,Yes,No,Yes,Electronic check,4,0,Churn
+CUST00817,20,1540.04,28773.31,Month-to-month,DSL,Yes,Yes,Yes,Credit card,1,0,Churn
+CUST00818,53,1635.07,94394.88,Month-to-month,Fiber,Yes,No,Yes,Mailed check,0,1,Churn
+CUST00819,12,1117.76,12908.06,Month-to-month,DSL,Yes,No,No,Credit card,2,1,Churn
+CUST00820,55,1541.27,86643.63,Month-to-month,Fiber,Yes,Yes,No,Mailed check,2,0,Churn
+CUST00821,54,988.11,58291.44,Two year,DSL,Yes,No,No,Electronic check,3,0,Not Churn
+CUST00822,46,1037.32,44979.61,Two year,DSL,Yes,No,Yes,Electronic check,1,2,Not Churn
+CUST00823,55,1500.26,73500.57,One year,DSL,Yes,Yes,Yes,Mailed check,0,2,Not Churn
+CUST00824,,1289.28,75071.59,Month-to-month,Fiber,Yes,No,No,Electronic check,2,0,Churn
+CUST00825,14,1815.4,25943.64,One year,Fiber,Yes,Yes,Yes,Electronic check,0,1,Not Churn
+CUST00826,69,1736.32,,One year,Fiber,Yes,Yes,Yes,Electronic check,4,2,Not Churn
+CUST00827,30,1320.53,43387.01,Two year,DSL,No,Yes,Yes,,1,0,Not Churn
+CUST00828,29,1452.17,46353.53,One year,Fiber,Yes,No,No,Credit card,2,0,Not Churn
+CUST00829,59,592.76,35312.56,Month-to-month,None,Yes,No,No,Credit card,0,2,Not Churn
+CUST00830,7,1056.81,7360.75,One year,DSL,Yes,No,Yes,Mailed check,1,1,Churn
+CUST00831,18,1671.3,27394.84,One year,Fiber,Yes,Yes,Yes,Mailed check,0,0,Not Churn
+CUST00832,42,1276.97,51417.04,Month-to-month,DSL,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST00833,62,699.44,40217.02,Month-to-month,None,Yes,No,No,Mailed check,2,0,Not Churn
+CUST00834,9,1407.57,12794.9,Month-to-month,Fiber,Yes,No,No,Mailed check,2,0,Churn
+CUST00835,46,1435.96,66312.49,Two year,Fiber,Yes,Yes,No,Bank transfer,2,1,Not Churn
+CUST00836,44,1651.08,,Month-to-month,Fiber,Yes,No,Yes,Electronic check,2,2,Not Churn
+CUST00837,18,1719.75,33716.84,Two year,Fiber,Yes,Yes,Yes,Electronic check,1,2,Not Churn
+CUST00838,48,1325.75,64866.42,Month-to-month,Fiber,No,Yes,No,Credit card,1,0,Not Churn
+CUST00839,14,1045.95,14947.99,Month-to-month,Fiber,No,No,No,Mailed check,0,0,Churn
+CUST00840,9,1033.38,9838.93,Month-to-month,Fiber,No,Yes,No,Electronic check,3,0,Not Churn
+CUST00841,65,1263.79,75971.19,One year,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST00842,61,1551.7,,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,0,Churn
+CUST00843,30,1065.51,29234.34,Two year,DSL,Yes,No,Yes,Mailed check,3,1,Not Churn
+CUST00844,56,1454.98,77994.29,Month-to-month,Fiber,Yes,No,No,Mailed check,2,0,Churn
+CUST00845,50,1350.71,67276.69,Two year,DSL,Yes,No,Yes,Credit card,1,1,Not Churn
+CUST00846,60,1472.38,96436.25,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,1,0,Not Churn
+CUST00847,69,736.96,45797.7,Month-to-month,None,Yes,No,No,Electronic check,3,1,Not Churn
+CUST00848,52,1834.06,96619.83,Two year,Fiber,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST00849,6,1231.4,7796.56,Two year,Fiber,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST00850,40,1372.28,49809.82,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,1,1,Churn
+CUST00851,5,1710.99,9414.17,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,2,0,Churn
+CUST00852,19,1383.45,28648.38,Two year,DSL,Yes,No,Yes,Electronic check,0,3,Churn
+CUST00853,53,841.29,40359.92,Month-to-month,DSL,Yes,No,No,Credit card,2,0,Not Churn
+CUST00854,48,1137.36,57924.08,One year,DSL,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST00855,27,1189.71,31583.77,Two year,DSL,Yes,Yes,No,Bank transfer,0,0,Not Churn
+CUST00856,42,1162.61,46679.52,Month-to-month,DSL,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST00857,30,1044.37,28249.97,Month-to-month,DSL,Yes,No,No,Bank transfer,2,1,Churn
+CUST00858,68,1581.7,114129.24,Month-to-month,Fiber,No,No,Yes,Electronic check,2,0,Not Churn
+CUST00859,46,1193.84,51376.41,One year,Fiber,Yes,No,No,Mailed check,3,0,Not Churn
+CUST00860,20,300.0,5987.62,Month-to-month,None,No,No,No,Electronic check,3,1,Churn
+CUST00861,37,1045.69,40004.46,Month-to-month,DSL,Yes,Yes,No,Mailed check,3,3,Churn
+CUST00862,72,977.19,67497.28,One year,DSL,Yes,No,No,Mailed check,1,0,Not Churn
+CUST00863,66,683.61,46877.72,Month-to-month,None,Yes,No,No,Bank transfer,4,0,Churn
+CUST00864,51,1425.82,79930.57,Month-to-month,Fiber,Yes,No,No,Mailed check,1,0,Not Churn
+CUST00865,15,1653.98,27372.06,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,4,0,Churn
+CUST00866,10,680.26,6173.83,Month-to-month,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00867,21,1938.85,44567.97,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,1,1,Churn
+CUST00868,58,1299.38,81634.68,Month-to-month,DSL,No,Yes,Yes,Bank transfer,5,1,Not Churn
+CUST00869,39,1406.99,58341.77,Month-to-month,Fiber,Yes,No,No,Electronic check,0,0,Not Churn
+CUST00870,54,1280.83,67658.61,Two year,Fiber,Yes,No,Yes,Mailed check,3,0,Churn
+CUST00871,70,1331.62,86878.33,Month-to-month,Fiber,No,No,No,Bank transfer,1,0,Not Churn
+CUST00872,15,1252.81,20722.74,Month-to-month,Fiber,Yes,No,No,Mailed check,5,0,Churn
+CUST00873,40,1295.64,54670.96,One year,Fiber,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST00874,65,1615.44,110511.79,Month-to-month,Fiber,Yes,Yes,No,Credit card,0,1,Churn
+CUST00875,46,,76169.3,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,1,1,Not Churn
+CUST00876,61,514.17,28997.23,One year,None,Yes,No,No,Bank transfer,2,1,Not Churn
+CUST00877,68,1570.51,110493.26,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST00878,47,1322.17,59913.9,One year,DSL,Yes,No,Yes,Mailed check,1,2,Not Churn
+CUST00879,54,1893.95,111833.82,Two year,Fiber,Yes,Yes,Yes,Bank transfer,1,2,Not Churn
+CUST00880,31,938.33,30339.93,One year,,Yes,No,No,Electronic check,0,0,Not Churn
+CUST00881,58,1278.04,74644.49,Month-to-month,Fiber,Yes,No,No,Credit card,1,1,Not Churn
+CUST00882,8,1321.99,11204.54,Month-to-month,Fiber,Yes,No,No,Credit card,1,0,Not Churn
+CUST00883,66,1356.81,98496.24,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,1,0,Not Churn
+CUST00884,12,741.19,9668.58,Month-to-month,None,Yes,No,No,Electronic check,4,1,Not Churn
+CUST00885,17,1831.04,29692.78,One year,Fiber,Yes,Yes,Yes,Mailed check,0,2,Not Churn
+CUST00886,54,1045.48,56280.19,One year,DSL,Yes,No,No,Mailed check,2,0,Not Churn
+CUST00887,56,1712.64,101967.71,Month-to-month,Fiber,Yes,No,Yes,,3,0,Not Churn
+CUST00888,20,1210.07,22886.62,Month-to-month,DSL,Yes,No,Yes,Bank transfer,4,0,Churn
+CUST00889,21,1653.69,31663.52,Two year,Fiber,No,Yes,Yes,Credit card,2,1,Not Churn
+CUST00890,16,1404.14,23310.9,One year,DSL,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST00891,51,1179.66,63899.01,One year,,Yes,No,No,Credit card,2,2,Not Churn
+CUST00892,72,1749.72,116715.99,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,3,0,Not Churn
+CUST00893,15,642.3,10608.21,Month-to-month,None,Yes,No,No,Mailed check,0,0,Not Churn
+CUST00894,31,800.45,24085.54,Two year,DSL,Yes,No,No,Mailed check,2,2,Churn
+CUST00895,20,1647.13,32985.26,Two year,Fiber,Yes,Yes,Yes,Mailed check,1,0,Not Churn
+CUST00896,43,1379.16,56128.71,One year,Fiber,Yes,No,Yes,Credit card,3,1,Not Churn
+CUST00897,20,1337.57,24341.22,One year,Fiber,Yes,No,No,Mailed check,1,0,Not Churn
+CUST00898,58,1173.24,72850.77,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,2,1,Not Churn
+CUST00899,60,1314.69,,Two year,DSL,Yes,Yes,Yes,Bank transfer,2,0,Churn
+CUST00900,24,1171.83,26443.34,Month-to-month,DSL,Yes,No,No,Bank transfer,4,0,Churn
+CUST00901,37,713.86,27525.73,Two year,None,Yes,No,No,Mailed check,3,1,Not Churn
+CUST00902,51,1285.25,69842.46,Two year,DSL,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00903,15,545.2,7931.93,Month-to-month,None,Yes,No,No,Bank transfer,1,1,Churn
+CUST00904,27,1445.01,41873.74,Month-to-month,Fiber,Yes,No,No,Mailed check,0,0,Not Churn
+CUST00905,37,1793.09,62791.36,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,1,2,Not Churn
+CUST00906,8,1393.92,11655.1,One year,Fiber,Yes,No,No,Credit card,3,0,Churn
+CUST00907,48,1479.51,68840.24,Two year,Fiber,Yes,No,Yes,Bank transfer,0,1,Not Churn
+CUST00908,55,1396.32,79867.46,Month-to-month,DSL,Yes,No,Yes,Bank transfer,2,1,Not Churn
+CUST00909,43,1602.6,63767.75,Month-to-month,Fiber,Yes,Yes,No,Mailed check,2,1,Not Churn
+CUST00910,54,1363.75,65756.9,One year,Fiber,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST00911,6,1337.46,7548.95,Month-to-month,Fiber,Yes,No,No,,0,0,Not Churn
+CUST00912,20,,22937.94,One year,DSL,No,No,Yes,Bank transfer,1,0,Churn
+CUST00913,45,1494.39,63075.43,Month-to-month,DSL,Yes,Yes,Yes,Credit card,0,3,Not Churn
+CUST00914,43,1815.37,73064.86,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,1,0,Not Churn
+CUST00915,66,1486.83,92841.25,Month-to-month,Fiber,Yes,No,No,Electronic check,2,1,Churn
+CUST00916,52,1752.25,86617.62,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,0,2,Churn
+CUST00917,33,1426.69,46103.23,Month-to-month,DSL,No,Yes,Yes,Electronic check,4,0,Churn
+CUST00918,26,1594.03,41161.17,Two year,Fiber,Yes,Yes,Yes,Credit card,1,0,Not Churn
+CUST00919,51,1249.66,63267.69,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST00920,60,518.35,29882.62,Month-to-month,None,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST00921,44,1441.79,70011.27,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,4,1,Churn
+CUST00922,56,1768.59,106312.33,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,4,0,Not Churn
+CUST00923,1,1124.48,1154.48,Month-to-month,DSL,Yes,Yes,No,Bank transfer,1,1,Churn
+CUST00924,58,320.76,18412.56,One year,None,Yes,No,No,Credit card,0,0,Not Churn
+CUST00925,69,1066.63,69963.7,Month-to-month,DSL,Yes,No,No,Credit card,3,1,Not Churn
+CUST00926,58,527.15,32420.61,One year,None,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST00927,58,1495.0,90000.19,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,1,Not Churn
+CUST00928,9,1366.04,11369.47,Two year,DSL,Yes,Yes,No,Mailed check,0,1,Churn
+CUST00929,43,1445.08,65421.88,Month-to-month,Fiber,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST00930,48,1482.12,64905.23,Month-to-month,Fiber,Yes,No,Yes,Mailed check,2,0,Churn
+CUST00931,38,1493.15,56784.68,Month-to-month,,Yes,No,Yes,Mailed check,0,0,Not Churn
+CUST00932,8,835.41,6445.09,Month-to-month,DSL,Yes,No,No,Electronic check,1,0,Churn
+CUST00933,72,1709.32,126514.14,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,2,0,Not Churn
+CUST00934,8,1346.16,10789.06,Two year,DSL,Yes,No,Yes,Bank transfer,3,0,Churn
+CUST00935,50,1204.16,58256.1,Month-to-month,DSL,Yes,Yes,No,,2,0,Not Churn
+CUST00936,2,1283.81,2429.65,Month-to-month,DSL,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST00937,63,1719.48,100535.14,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,2,1,Churn
+CUST00938,67,1174.81,71647.26,Two year,DSL,Yes,No,No,Mailed check,2,1,Not Churn
+CUST00939,55,1738.83,90670.03,Month-to-month,Fiber,Yes,No,Yes,Electronic check,0,0,Not Churn
+CUST00940,44,1002.79,44925.04,Month-to-month,Fiber,No,No,No,Mailed check,0,1,Not Churn
+CUST00941,19,,24275.07,Month-to-month,Fiber,Yes,No,No,Electronic check,2,1,Churn
+CUST00942,,1324.5,66630.8,One year,DSL,Yes,No,Yes,Credit card,3,1,Not Churn
+CUST00943,25,1191.22,28554.44,One year,DSL,Yes,No,Yes,Bank transfer,1,1,Churn
+CUST00944,8,1337.43,,Two year,DSL,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST00945,67,1641.35,,One year,Fiber,Yes,No,Yes,Mailed check,2,0,Churn
+CUST00946,38,1210.82,48914.78,Two year,DSL,Yes,No,Yes,Mailed check,2,1,Not Churn
+CUST00947,49,1615.03,71699.59,Two year,Fiber,Yes,No,Yes,Electronic check,0,0,Not Churn
+CUST00948,26,1094.16,26588.07,One year,Fiber,No,No,No,Electronic check,3,1,Churn
+CUST00949,44,512.39,22784.47,Two year,None,Yes,No,No,Credit card,2,3,Not Churn
+CUST00950,6,1827.88,11476.9,One year,Fiber,Yes,Yes,Yes,Mailed check,1,0,Churn
+CUST00951,10,1474.34,13580.15,Two year,DSL,Yes,Yes,Yes,Credit card,1,1,Not Churn
+CUST00952,52,1407.82,77861.16,Month-to-month,Fiber,No,No,Yes,,3,0,Churn
+CUST00953,60,1494.92,99173.24,Month-to-month,Fiber,Yes,No,No,Mailed check,0,0,Not Churn
+CUST00954,52,1293.34,61110.81,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST00955,47,886.26,42390.41,One year,DSL,Yes,No,No,Credit card,5,1,Churn
+CUST00956,44,1786.23,73919.19,One year,Fiber,Yes,Yes,Yes,Mailed check,1,2,Not Churn
+CUST00957,30,1154.72,36979.77,One year,Fiber,No,No,No,Mailed check,0,0,Not Churn
+CUST00958,38,1445.15,50980.84,One year,Fiber,Yes,No,Yes,Mailed check,0,0,Not Churn
+CUST00959,26,1884.17,50378.09,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,1,0,Not Churn
+CUST00960,15,1751.36,27976.1,Two year,Fiber,Yes,No,Yes,Bank transfer,3,2,Churn
+CUST00961,8,594.51,4809.68,Month-to-month,None,Yes,No,No,Mailed check,1,3,Churn
+CUST00962,50,1252.1,58919.46,Month-to-month,Fiber,Yes,No,No,Electronic check,1,3,Not Churn
+CUST00963,15,1829.17,25030.02,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,0,0,Not Churn
+CUST00964,65,613.27,42100.75,Month-to-month,None,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST00965,31,,42281.26,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,1,0,Not Churn
+CUST00966,66,1428.51,85901.04,One year,Fiber,Yes,No,No,Electronic check,2,1,Churn
+CUST00967,57,1375.35,75189.83,Month-to-month,DSL,Yes,Yes,No,Bank transfer,2,1,Churn
+CUST00968,6,414.38,2745.64,Two year,None,No,No,No,Credit card,3,0,Not Churn
+CUST00969,51,1145.18,52247.13,Two year,DSL,Yes,Yes,No,Bank transfer,4,1,Churn
+CUST00970,64,1275.3,72666.9,Month-to-month,Fiber,No,Yes,No,Electronic check,1,0,Not Churn
+CUST00971,15,1089.33,17435.21,Month-to-month,DSL,Yes,No,No,Bank transfer,4,0,Not Churn
+CUST00972,45,1060.73,43873.37,One year,DSL,Yes,No,No,Credit card,1,1,Not Churn
+CUST00973,20,1301.78,28086.43,One year,DSL,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST00974,14,1320.8,-500,Two year,DSL,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST00975,45,1462.81,68329.07,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST00976,36,1413.98,55394.77,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST00977,20,1412.57,28249.45,Two year,Fiber,Yes,No,Yes,Electronic check,4,0,Churn
+CUST00978,36,1488.58,56694.91,Two year,Fiber,Yes,No,Yes,Credit card,2,2,Churn
+CUST00979,4,1346.8,5145.9,Month-to-month,DSL,Yes,Yes,No,Mailed check,2,0,Churn
+CUST00980,39,1143.83,40554.8,Two year,DSL,Yes,No,No,Bank transfer,4,1,Not Churn
+CUST00981,1,1452.53,1314.69,One year,Fiber,No,Yes,Yes,Mailed check,1,1,Churn
+CUST00982,26,1234.84,35002.02,One year,Fiber,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST00983,-1,1191.5,6549.84,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,1,Churn
+CUST00984,45,503.51,22843.21,Month-to-month,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00985,17,1447.7,27033.09,One year,DSL,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST00986,71,1262.74,80149.33,Month-to-month,DSL,Yes,Yes,No,Credit card,1,1,Not Churn
+CUST00987,2,686.24,1228.79,Month-to-month,DSL,No,No,No,Electronic check,0,1,Not Churn
+CUST00988,68,1245.34,84494.75,Month-to-month,Fiber,Yes,No,No,Electronic check,2,2,Not Churn
+CUST00989,65,1281.05,79060.67,Month-to-month,DSL,Yes,Yes,No,Mailed check,1,1,Not Churn
+CUST00990,54,1172.31,63486.79,One year,,Yes,No,Yes,Electronic check,0,1,Not Churn
+CUST00991,37,387.37,,One year,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST00992,30,1409.91,40544.74,Month-to-month,Fiber,Yes,No,No,Mailed check,2,0,Not Churn
+CUST00993,72,1334.57,94941.72,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,2,Not Churn
+CUST00994,47,1273.05,65203.41,Two year,Fiber,Yes,No,No,Credit card,2,2,Not Churn
+CUST00995,11,1458.79,16931.29,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,3,0,Not Churn
+CUST00996,51,1743.71,90667.06,One year,Fiber,Yes,No,Yes,Mailed check,1,1,Not Churn
+CUST00997,56,1363.32,80104.11,One year,DSL,Yes,No,Yes,Electronic check,3,1,Not Churn
+CUST00998,6,1332.42,8738.76,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,1,Not Churn
+CUST00999,28,1468.27,39616.09,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,6,2,Churn
+CUST01000,27,1599.19,43478.06,Month-to-month,,Yes,No,Yes,Credit card,1,1,Not Churn
+CUST01001,7,860.37,6154.39,Month-to-month,None,Yes,No,No,Bank transfer,2,2,Not Churn
+CUST01002,46,1126.58,,Month-to-month,Fiber,Yes,No,No,Credit card,1,3,Not Churn
+CUST01003,31,1724.88,48608.33,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,2,2,Churn
+CUST01004,27,1232.24,36793.78,Two year,Fiber,Yes,No,No,Mailed check,0,0,Not Churn
+CUST01005,18,973.25,16402.06,One year,DSL,Yes,No,No,Credit card,1,0,Not Churn
+CUST01006,30,1220.05,35311.56,One year,Fiber,No,No,Yes,Credit card,1,0,Not Churn
+CUST01007,38,1326.93,49355.78,One year,DSL,Yes,Yes,No,Bank transfer,6,1,Churn
+CUST01008,56,300.0,18647.33,Two year,None,No,No,No,Bank transfer,2,1,Not Churn
+CUST01009,9,1600.36,15744.48,One year,Fiber,Yes,Yes,Yes,Credit card,0,2,Churn
+CUST01010,46,711.5,35354.85,Month-to-month,None,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01011,30,1478.55,45720.86,Month-to-month,Fiber,Yes,No,Yes,Credit card,0,1,Churn
+CUST01012,24,1222.77,30067.69,Month-to-month,Fiber,No,Yes,No,Credit card,1,0,Not Churn
+CUST01013,44,947.52,37294.08,Month-to-month,DSL,Yes,No,No,Mailed check,2,0,Churn
+CUST01014,33,1243.85,38298.09,Two year,DSL,Yes,Yes,No,Mailed check,1,0,Not Churn
+CUST01015,8,1662.46,14151.15,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,0,1,Churn
+CUST01016,66,644.73,38753.35,Month-to-month,None,Yes,No,No,Credit card,1,0,Not Churn
+CUST01017,48,1925.53,84646.12,Month-to-month,,Yes,Yes,Yes,Mailed check,1,0,Not Churn
+CUST01018,13,429.9,6170.43,Month-to-month,None,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01019,60,1613.48,102179.12,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST01020,11,1174.33,14233.66,Two year,DSL,Yes,No,Yes,Credit card,2,4,Churn
+CUST01021,1,1355.65,1215.34,One year,Fiber,No,No,Yes,Electronic check,2,2,Churn
+CUST01022,3,1630.63,4903.73,Two year,Fiber,No,Yes,Yes,Electronic check,0,0,Not Churn
+CUST01023,19,1543.68,26311.23,Month-to-month,DSL,Yes,Yes,Yes,Mailed check,1,1,Not Churn
+CUST01024,37,1119.47,44654.12,Two year,DSL,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST01025,3,1284.62,3756.76,Month-to-month,Fiber,No,Yes,No,Electronic check,3,0,Not Churn
+CUST01026,35,1111.93,36626.1,Month-to-month,DSL,No,No,Yes,Mailed check,1,0,Not Churn
+CUST01027,49,1804.18,91557.16,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,2,0,Not Churn
+CUST01028,9,1253.83,10752.19,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,3,3,Churn
+CUST01029,23,1364.58,33312.02,One year,DSL,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST01030,25,1356.79,31618.92,Month-to-month,DSL,Yes,No,Yes,Credit card,4,1,Not Churn
+CUST01031,22,962.73,20129.32,Two year,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST01032,57,1112.49,57853.29,Two year,Fiber,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST01033,71,1605.38,103730.53,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,1,Churn
+CUST01034,35,1734.82,63327.85,One year,Fiber,Yes,Yes,Yes,Credit card,1,0,Not Churn
+CUST01035,48,1518.27,70239.27,Two year,Fiber,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST01036,60,1575.01,104147.64,Two year,Fiber,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST01037,25,1193.83,27986.43,Month-to-month,DSL,Yes,Yes,No,Electronic check,1,1,Not Churn
+CUST01038,52,1738.26,97914.46,One year,DSL,Yes,Yes,Yes,Bank transfer,3,2,Not Churn
+CUST01039,64,1215.69,75556.49,Month-to-month,Fiber,Yes,No,Yes,Mailed check,3,0,Not Churn
+CUST01040,17,1185.3,20650.28,Month-to-month,DSL,Yes,No,No,Credit card,2,1,Not Churn
+CUST01041,29,1544.53,43269.31,Two year,Fiber,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST01042,7,1130.73,7569.75,Month-to-month,DSL,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01043,53,1930.18,106263.03,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,3,0,Churn
+CUST01044,46,1313.46,56132.53,One year,Fiber,Yes,Yes,No,Mailed check,0,0,Not Churn
+CUST01045,5,1502.23,7114.91,Two year,DSL,Yes,No,Yes,Mailed check,2,1,Churn
+CUST01046,13,1409.56,18051.03,Month-to-month,Fiber,Yes,Yes,No,Electronic check,1,0,Churn
+CUST01047,36,1330.94,50894.21,Two year,Fiber,Yes,No,No,Electronic check,3,1,Churn
+CUST01048,67,795.92,48421.31,Two year,DSL,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01049,44,1318.74,61223.64,Two year,DSL,Yes,No,Yes,,1,0,Not Churn
+CUST01050,64,1434.17,97836.25,Two year,Fiber,Yes,No,No,Credit card,0,1,Not Churn
+CUST01051,51,1069.94,55020.35,Month-to-month,DSL,Yes,No,No,Credit card,1,0,Not Churn
+CUST01052,53,1064.0,53679.53,One year,DSL,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01053,61,1456.55,95313.55,One year,DSL,Yes,Yes,Yes,Credit card,1,0,Not Churn
+CUST01054,6,614.39,4066.15,Month-to-month,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST01055,20,1546.16,32654.71,One year,DSL,Yes,Yes,No,Credit card,0,0,Not Churn
+CUST01056,24,995.2,24825.2,One year,DSL,Yes,No,No,Electronic check,0,0,Not Churn
+CUST01057,13,1400.81,19055.24,Month-to-month,Fiber,Yes,No,Yes,Credit card,0,1,Not Churn
+CUST01058,22,1393.73,27757.64,Month-to-month,DSL,Yes,Yes,No,Electronic check,1,0,Churn
+CUST01059,39,567.13,22370.44,Month-to-month,None,Yes,No,No,Credit card,3,0,Not Churn
+CUST01060,48,1403.45,65484.12,One year,Fiber,Yes,Yes,No,,1,0,Not Churn
+CUST01061,19,684.35,13393.24,Two year,None,Yes,No,No,Bank transfer,3,1,Not Churn
+CUST01062,22,1404.68,29499.69,One year,Fiber,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST01063,50,1576.79,85760.72,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,2,Not Churn
+CUST01064,39,1534.3,58284.31,One year,DSL,Yes,Yes,Yes,Bank transfer,3,0,Churn
+CUST01065,56,1580.42,,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,4,0,Churn
+CUST01066,69,924.9,61264.42,Month-to-month,Fiber,No,No,No,Mailed check,2,1,Not Churn
+CUST01067,30,355.74,11495.58,Month-to-month,None,No,No,No,Electronic check,4,0,Not Churn
+CUST01068,43,1544.56,61687.0,Two year,Fiber,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST01069,60,1365.44,77917.94,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,2,Churn
+CUST01070,8,1361.06,11963.88,Month-to-month,Fiber,Yes,No,Yes,Mailed check,2,1,Not Churn
+CUST01071,64,1295.14,90332.87,Month-to-month,DSL,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST01072,14,1231.7,16517.14,Month-to-month,DSL,Yes,No,Yes,Credit card,3,0,Churn
+CUST01073,37,1072.08,40551.8,Month-to-month,DSL,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST01074,29,1216.81,32936.26,Two year,DSL,Yes,No,No,Mailed check,2,1,Not Churn
+CUST01075,19,1908.93,37721.2,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,0,0,Churn
+CUST01076,3,522.86,1502.74,Two year,None,Yes,No,No,Electronic check,3,0,Not Churn
+CUST01077,55,1335.05,65438.08,Month-to-month,DSL,Yes,Yes,No,Electronic check,2,1,Not Churn
+CUST01078,1,1262.27,1293.34,Two year,DSL,Yes,No,Yes,Mailed check,2,0,Churn
+CUST01079,72,732.71,49598.9,One year,None,Yes,No,No,Electronic check,1,1,Not Churn
+CUST01080,26,1575.14,40998.07,Two year,Fiber,Yes,No,Yes,Credit card,5,2,Churn
+CUST01081,5,514.46,,Month-to-month,None,Yes,No,No,Credit card,4,1,Churn
+CUST01082,28,913.87,24239.99,Month-to-month,None,Yes,No,No,Mailed check,0,1,Churn
+CUST01083,65,541.6,33589.98,Month-to-month,None,Yes,No,No,Electronic check,0,0,Not Churn
+CUST01084,72,1644.84,130946.14,One year,Fiber,Yes,Yes,Yes,Credit card,4,0,Not Churn
+CUST01085,,1740.92,80733.59,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,0,0,Not Churn
+CUST01086,17,1660.72,27129.12,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,0,Churn
+CUST01087,44,1336.85,61967.94,One year,DSL,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST01088,14,1238.32,,Month-to-month,DSL,Yes,No,No,Credit card,2,1,Churn
+CUST01089,10,1218.32,12220.19,Two year,DSL,Yes,No,Yes,Bank transfer,1,0,Churn
+CUST01090,25,556.53,13196.46,Month-to-month,None,Yes,No,No,Mailed check,2,0,Not Churn
+CUST01091,27,1300.88,33926.6,Two year,DSL,Yes,No,Yes,Mailed check,3,0,Not Churn
+CUST01092,48,1554.91,67285.19,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,0,0,Not Churn
+CUST01093,21,1279.65,25689.24,Two year,DSL,Yes,No,Yes,Electronic check,3,0,Churn
+CUST01094,,689.36,23955.66,Month-to-month,None,Yes,No,No,Mailed check,0,0,Not Churn
+CUST01095,48,1219.35,64084.86,Month-to-month,DSL,Yes,No,No,Credit card,1,1,Not Churn
+CUST01096,70,1366.29,104457.18,Month-to-month,Fiber,Yes,Yes,No,Credit card,0,0,Not Churn
+CUST01097,3,931.37,3063.46,Month-to-month,None,Yes,No,No,Mailed check,0,3,Churn
+CUST01098,35,1661.48,58755.61,Month-to-month,Fiber,Yes,No,Yes,Electronic check,3,0,Churn
+CUST01099,10,672.28,6099.96,One year,None,Yes,No,No,Mailed check,1,1,Not Churn
+CUST01100,72,1552.97,101744.54,One year,Fiber,Yes,Yes,Yes,Mailed check,2,1,Not Churn
+CUST01101,25,1199.8,32776.96,Month-to-month,DSL,Yes,Yes,No,Credit card,3,0,Not Churn
+CUST01102,59,860.51,56167.53,Month-to-month,Fiber,No,No,No,Credit card,3,1,Not Churn
+CUST01103,68,1660.87,121765.44,Month-to-month,Fiber,No,Yes,Yes,Mailed check,5,0,Not Churn
+CUST01104,72,676.44,47197.41,Month-to-month,None,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST01105,40,1476.32,56671.46,Month-to-month,Fiber,Yes,Yes,No,Electronic check,1,1,Not Churn
+CUST01106,36,1433.46,,One year,DSL,Yes,Yes,Yes,Credit card,2,0,Not Churn
+CUST01107,23,1700.04,41477.72,Month-to-month,Fiber,Yes,No,Yes,Electronic check,3,1,Churn
+CUST01108,38,1745.49,73099.53,Month-to-month,Fiber,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST01109,70,1247.52,78276.47,Month-to-month,DSL,Yes,No,Yes,Bank transfer,3,2,Not Churn
+CUST01110,2,1036.75,1848.42,One year,DSL,Yes,No,No,Electronic check,2,2,Churn
+CUST01111,55,551.63,32174.11,Month-to-month,None,Yes,No,No,Mailed check,2,0,Not Churn
+CUST01112,7,1593.41,11052.44,One year,Fiber,Yes,Yes,No,Credit card,1,1,Churn
+CUST01113,48,1687.54,89350.37,Two year,Fiber,No,Yes,Yes,Credit card,1,1,Not Churn
+CUST01114,18,1519.14,27747.53,One year,Fiber,Yes,No,Yes,Credit card,2,2,Not Churn
+CUST01115,21,1607.5,30287.72,Two year,Fiber,Yes,Yes,No,Bank transfer,1,1,Not Churn
+CUST01116,60,1327.85,88026.94,Month-to-month,Fiber,Yes,Yes,No,,1,0,Not Churn
+CUST01117,58,676.8,42776.98,Two year,None,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST01118,67,1184.53,82980.89,Month-to-month,DSL,Yes,Yes,No,Credit card,1,1,Not Churn
+CUST01119,17,-20,21605.99,One year,Fiber,Yes,No,No,Electronic check,3,1,Churn
+CUST01120,17,1004.5,-200,Two year,DSL,Yes,No,No,Mailed check,1,0,Churn
+CUST01121,19,1729.38,35795.75,Month-to-month,,Yes,No,Yes,Mailed check,2,0,Churn
+CUST01122,7,1576.22,11665.49,Two year,Fiber,Yes,Yes,No,Credit card,2,0,Not Churn
+CUST01123,55,516.44,30885.0,One year,None,No,No,No,Credit card,1,0,Not Churn
+CUST01124,62,1654.8,98401.64,One year,DSL,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST01125,37,1408.56,47515.99,Two year,DSL,Yes,Yes,Yes,Mailed check,1,0,Not Churn
+CUST01126,59,1084.32,56957.7,One year,DSL,Yes,No,No,Bank transfer,1,1,Not Churn
+CUST01127,52,1479.82,76922.24,One year,Fiber,No,No,Yes,Bank transfer,4,0,Churn
+CUST01128,3,1224.07,3712.91,Month-to-month,DSL,Yes,No,No,Electronic check,2,0,Not Churn
+CUST01129,34,879.21,30084.22,One year,None,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01130,36,765.76,27100.73,Month-to-month,None,Yes,No,No,Electronic check,3,0,Churn
+CUST01131,12,1095.07,13073.4,One year,Fiber,Yes,No,No,Electronic check,2,0,Not Churn
+CUST01132,12,1191.95,13285.08,One year,DSL,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01133,67,1545.33,106786.99,Month-to-month,Fiber,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST01134,62,1572.24,96340.55,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,1,Not Churn
+CUST01135,,1355.89,49184.35,Two year,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01136,31,1586.76,50297.01,Two year,Fiber,Yes,Yes,Yes,Credit card,3,0,Not Churn
+CUST01137,41,,70798.27,One year,Fiber,Yes,Yes,No,Mailed check,3,1,Churn
+CUST01138,20,790.24,14362.38,Month-to-month,None,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01139,29,1319.24,36952.39,Month-to-month,Fiber,No,No,No,Mailed check,3,0,Not Churn
+CUST01140,62,1014.34,58248.79,One year,DSL,Yes,No,No,Electronic check,3,1,Not Churn
+CUST01141,66,1289.09,84605.58,Month-to-month,,Yes,No,No,Bank transfer,3,0,Churn
+CUST01142,70,840.73,62574.43,Month-to-month,None,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST01143,72,1464.91,113716.1,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,1,1,Not Churn
+CUST01144,35,446.03,15304.85,Two year,None,Yes,No,No,Bank transfer,1,1,Not Churn
+CUST01145,20,1421.49,29355.22,Month-to-month,Fiber,Yes,No,Yes,Credit card,0,0,Churn
+CUST01146,34,1657.06,59998.46,One year,Fiber,Yes,Yes,No,Bank transfer,0,1,Not Churn
+CUST01147,59,1450.93,76429.89,One year,DSL,Yes,Yes,Yes,Mailed check,2,0,Not Churn
+CUST01148,55,1565.82,79128.81,Month-to-month,Fiber,Yes,No,Yes,Electronic check,0,0,Not Churn
+CUST01149,54,1352.77,72066.33,Month-to-month,Fiber,Yes,No,No,,4,1,Churn
+CUST01150,54,1220.93,71301.5,One year,Fiber,Yes,No,No,Bank transfer,3,1,Not Churn
+CUST01151,1,1470.41,1525.07,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,0,1,Churn
+CUST01152,7,1404.98,10710.37,Month-to-month,DSL,Yes,No,Yes,Electronic check,3,2,Churn
+CUST01153,54,1226.4,71712.62,One year,DSL,Yes,No,No,Bank transfer,2,1,Not Churn
+CUST01154,35,1544.81,53592.81,Two year,DSL,Yes,Yes,Yes,Bank transfer,2,0,Not Churn
+CUST01155,10,532.8,4960.75,Month-to-month,None,Yes,No,No,Bank transfer,4,3,Churn
+CUST01156,58,1534.16,96880.22,Month-to-month,Fiber,Yes,Yes,No,Credit card,4,0,Churn
+CUST01157,43,1622.64,,One year,Fiber,Yes,Yes,Yes,Mailed check,2,0,Churn
+CUST01158,64,1028.1,,Two year,DSL,Yes,No,No,Bank transfer,1,3,Not Churn
+CUST01159,43,428.07,17358.59,Month-to-month,None,Yes,No,No,Credit card,2,1,Not Churn
+CUST01160,2,824.8,1559.45,Month-to-month,None,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01161,42,1673.52,,Two year,Fiber,Yes,Yes,Yes,Mailed check,0,0,Not Churn
+CUST01162,71,1574.25,118828.99,Month-to-month,Fiber,Yes,Yes,Yes,Bank transfer,2,2,Not Churn
+CUST01163,21,1101.95,21855.48,One year,Fiber,No,No,No,Mailed check,1,1,Not Churn
+CUST01164,27,368.01,11024.79,Month-to-month,None,Yes,No,No,Credit card,3,1,Not Churn
+CUST01165,33,1284.52,41106.6,One year,DSL,Yes,No,Yes,Mailed check,4,1,Churn
+CUST01166,70,1111.1,69968.34,Month-to-month,DSL,Yes,No,No,Mailed check,4,2,Not Churn
+CUST01167,6,1337.23,7735.63,Two year,DSL,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST01168,9,1618.87,13937.86,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,1,Churn
+CUST01169,47,1244.09,64325.71,Month-to-month,Fiber,No,No,Yes,Mailed check,1,0,Not Churn
+CUST01170,24,1673.87,40099.3,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,3,0,Not Churn
+CUST01171,20,1451.58,26041.5,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,1,0,Not Churn
+CUST01172,46,1548.71,74934.63,Two year,DSL,Yes,Yes,Yes,Mailed check,0,0,Not Churn
+CUST01173,21,1405.9,30559.0,One year,DSL,Yes,No,Yes,Credit card,3,0,Not Churn
+CUST01174,65,1418.15,82810.32,Month-to-month,DSL,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST01175,8,1674.4,12532.06,One year,Fiber,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST01176,8,1156.52,9833.36,Month-to-month,DSL,Yes,Yes,No,Credit card,3,2,Not Churn
+CUST01177,30,1261.98,37674.5,One year,DSL,Yes,Yes,No,Mailed check,4,0,Not Churn
+CUST01178,22,609.19,12003.87,One year,None,Yes,No,No,Bank transfer,1,2,Not Churn
+CUST01179,10,415.97,3807.23,Month-to-month,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST01180,57,717.72,39927.24,Two year,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST01181,51,1298.24,58959.02,Month-to-month,DSL,Yes,Yes,No,Bank transfer,2,0,Not Churn
+CUST01182,49,1582.94,71059.33,Two year,,Yes,No,Yes,Electronic check,3,2,Churn
+CUST01183,37,1188.93,43207.81,One year,Fiber,Yes,No,No,Mailed check,1,1,Not Churn
+CUST01184,57,1727.39,92627.53,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,1,Not Churn
+CUST01185,72,1243.97,97811.96,One year,DSL,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST01186,40,1336.04,57451.07,Two year,DSL,Yes,Yes,No,Credit card,1,1,Not Churn
+CUST01187,60,1209.43,76461.47,Month-to-month,DSL,No,Yes,Yes,Bank transfer,1,0,Not Churn
+CUST01188,6,734.42,3979.99,Month-to-month,DSL,No,No,No,Credit card,2,0,Not Churn
+CUST01189,27,1629.24,48553.45,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,2,Not Churn
+CUST01190,69,1599.19,113780.58,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,2,0,Not Churn
+CUST01191,10,1612.17,17711.38,Two year,Fiber,Yes,No,Yes,Mailed check,2,0,Churn
+CUST01192,62,1516.02,85238.52,Two year,Fiber,Yes,Yes,No,Electronic check,0,0,Not Churn
+CUST01193,42,1574.33,64305.22,One year,Fiber,Yes,No,Yes,Bank transfer,2,2,Not Churn
+CUST01194,,695.29,43495.14,Month-to-month,None,Yes,No,No,Electronic check,2,1,Not Churn
+CUST01195,14,1459.39,22075.48,Two year,DSL,Yes,No,Yes,Credit card,1,0,Churn
+CUST01196,32,1055.08,36255.21,Two year,DSL,Yes,No,No,Mailed check,1,2,Not Churn
+CUST01197,26,1119.95,31372.97,Month-to-month,DSL,No,No,Yes,Mailed check,4,1,Churn
+CUST01198,32,1324.8,41479.67,Month-to-month,DSL,Yes,Yes,No,Mailed check,2,1,Churn
+CUST01199,34,393.39,14389.64,Month-to-month,None,Yes,No,No,Mailed check,1,0,Not Churn
+CUST01200,27,1640.59,41833.75,Month-to-month,Fiber,Yes,No,Yes,Electronic check,1,2,Churn
+CUST01201,69,1466.56,108007.7,Month-to-month,,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST01202,15,1059.2,17310.85,Two year,DSL,Yes,No,No,Mailed check,0,0,Not Churn
+CUST01203,36,1703.59,59934.4,One year,Fiber,Yes,No,Yes,Credit card,3,1,Churn
+CUST01204,65,1372.2,87393.3,Month-to-month,DSL,Yes,Yes,No,Credit card,2,0,Not Churn
+CUST01205,23,1783.75,42020.32,One year,Fiber,Yes,Yes,Yes,Electronic check,0,1,Not Churn
+CUST01206,42,1626.29,66691.98,One year,DSL,Yes,Yes,Yes,Credit card,2,1,Not Churn
+CUST01207,39,1309.4,48485.3,Month-to-month,,Yes,Yes,No,Electronic check,2,0,Not Churn
+CUST01208,29,1600.66,47002.94,One year,Fiber,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST01209,7,1479.28,10316.12,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,1,1,Churn
+CUST01210,17,1685.09,28336.85,One year,Fiber,Yes,Yes,Yes,Electronic check,2,0,Not Churn
+CUST01211,-5,495.7,8628.62,Month-to-month,None,Yes,No,No,Electronic check,2,0,Churn
+CUST01212,31,1170.69,35141.17,Month-to-month,Fiber,Yes,No,No,Bank transfer,3,0,Churn
+CUST01213,19,1347.43,28283.33,Month-to-month,DSL,Yes,Yes,No,Mailed check,1,0,Churn
+CUST01214,13,1660.7,23125.58,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,3,0,Churn
+CUST01215,53,1299.48,72758.02,Month-to-month,DSL,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST01216,42,977.7,36887.99,One year,DSL,Yes,No,No,Mailed check,0,0,Not Churn
+CUST01217,10,1639.87,15512.77,Two year,Fiber,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST01218,28,1574.17,42143.07,One year,Fiber,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST01219,8,1092.89,8074.82,Month-to-month,DSL,No,No,Yes,Bank transfer,1,1,Churn
+CUST01220,28,1307.78,32615.92,One year,Fiber,No,Yes,No,,0,0,Not Churn
+CUST01221,22,1460.66,34826.21,One year,Fiber,Yes,Yes,No,Bank transfer,0,0,Not Churn
+CUST01222,2,1233.9,2280.38,Month-to-month,DSL,Yes,Yes,No,Bank transfer,3,2,Churn
+CUST01223,51,1440.76,81057.28,One year,DSL,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST01224,40,1608.31,57611.87,One year,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01225,72,1235.02,80288.39,One year,DSL,Yes,Yes,Yes,Bank transfer,1,0,Not Churn
+CUST01226,68,1336.76,97474.7,One year,Fiber,Yes,No,No,Bank transfer,0,1,Not Churn
+CUST01227,11,1439.93,16736.39,Month-to-month,Fiber,No,Yes,No,Credit card,2,1,Churn
+CUST01228,34,1335.11,50093.12,Month-to-month,DSL,Yes,No,Yes,Credit card,0,1,Not Churn
+CUST01229,40,1681.83,73482.54,Month-to-month,Fiber,No,Yes,Yes,Mailed check,3,0,Churn
+CUST01230,52,1923.0,105988.58,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,3,0,Not Churn
+CUST01231,58,1343.91,84794.67,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,4,1,Churn
+CUST01232,29,1550.82,49918.33,Month-to-month,Fiber,Yes,No,Yes,Mailed check,0,0,Not Churn
+CUST01233,71,1522.78,104045.06,Month-to-month,Fiber,Yes,No,Yes,Electronic check,2,0,Churn
+CUST01234,13,1286.31,18169.85,Two year,Fiber,No,Yes,No,Credit card,1,0,Not Churn
+CUST01235,15,1038.32,17273.53,One year,Fiber,No,No,No,Electronic check,3,0,Not Churn
+CUST01236,30,1849.78,52657.09,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,4,1,Churn
+CUST01237,62,1620.97,99350.97,Month-to-month,Fiber,Yes,Yes,No,Credit card,0,2,Not Churn
+CUST01238,66,1096.27,68938.68,Month-to-month,DSL,Yes,No,No,Mailed check,0,0,Not Churn
+CUST01239,59,1728.87,103590.7,Month-to-month,Fiber,Yes,No,Yes,Mailed check,0,1,Churn
+CUST01240,28,1343.23,40099.72,Two year,Fiber,Yes,No,No,Credit card,0,0,Not Churn
+CUST01241,59,1149.94,63016.04,Month-to-month,,No,No,No,Credit card,0,1,Not Churn
+CUST01242,63,1350.13,77662.34,One year,Fiber,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01243,57,1636.75,97510.64,Month-to-month,Fiber,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST01244,15,1770.32,27100.32,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,0,Churn
+CUST01245,33,649.95,21674.15,Month-to-month,None,Yes,No,No,Credit card,0,0,Not Churn
+CUST01246,36,1637.69,62203.95,Two year,Fiber,Yes,Yes,No,Mailed check,1,1,Not Churn
+CUST01247,69,1151.06,82794.4,Two year,DSL,No,Yes,Yes,Mailed check,0,1,Not Churn
+CUST01248,9,753.46,6337.24,Month-to-month,DSL,Yes,No,No,Electronic check,3,0,Churn
+CUST01249,13,1588.55,20234.08,One year,Fiber,Yes,No,Yes,Electronic check,2,0,Not Churn
+CUST01250,23,1357.45,33971.92,One year,Fiber,Yes,No,Yes,Mailed check,2,0,Not Churn
+CUST01251,14,1418.85,21114.75,Month-to-month,DSL,Yes,No,Yes,Mailed check,3,1,Churn
+CUST01252,34,1865.08,56713.8,Two year,Fiber,Yes,Yes,Yes,Electronic check,1,1,Not Churn
+CUST01253,29,720.19,19801.38,Month-to-month,None,Yes,No,No,Bank transfer,3,0,Churn
+CUST01254,39,1963.75,73848.4,One year,DSL,Yes,Yes,Yes,Mailed check,1,0,Not Churn
+CUST01255,31,1529.66,50417.5,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,1,Not Churn
+CUST01256,68,1954.77,137989.55,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,0,0,Not Churn
+CUST01257,14,1659.39,21315.43,One year,Fiber,Yes,Yes,Yes,Mailed check,1,0,Churn
+CUST01258,61,1360.7,75752.04,One year,Fiber,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST01259,32,853.44,,Month-to-month,DSL,No,No,No,Bank transfer,2,2,Not Churn
+CUST01260,71,1438.3,98970.49,Month-to-month,Fiber,Yes,Yes,No,Electronic check,2,0,Not Churn
+CUST01261,38,985.92,35959.64,One year,DSL,Yes,No,No,Credit card,0,0,Churn
+CUST01262,58,1273.86,81264.09,Month-to-month,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01263,19,1149.42,23785.42,Month-to-month,DSL,Yes,No,No,Mailed check,1,1,Churn
+CUST01264,53,580.05,30640.33,One year,None,Yes,No,No,Credit card,0,1,Not Churn
+CUST01265,2,1824.36,3462.67,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,0,Churn
+CUST01266,54,1640.79,91055.15,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,1,Churn
+CUST01267,47,1780.61,83095.57,Month-to-month,Fiber,Yes,Yes,Yes,Credit card,0,1,Not Churn
+CUST01268,57,1564.5,81381.15,One year,DSL,Yes,Yes,Yes,Electronic check,3,1,Churn
+CUST01269,35,1567.62,49509.44,Month-to-month,DSL,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST01270,51,1287.53,71086.77,Month-to-month,Fiber,Yes,No,No,Mailed check,4,0,Churn
+CUST01271,10,1207.45,13299.87,One year,Fiber,Yes,No,No,Mailed check,0,0,Not Churn
+CUST01272,34,300.0,9253.75,Month-to-month,None,No,No,No,Electronic check,0,1,Not Churn
+CUST01273,4,984.1,3692.84,Month-to-month,DSL,Yes,Yes,No,Bank transfer,1,1,Not Churn
+CUST01274,61,1271.88,85318.79,Two year,Fiber,Yes,No,No,Electronic check,3,1,Not Churn
+CUST01275,38,1109.91,39144.16,Month-to-month,DSL,Yes,Yes,No,Credit card,0,0,Not Churn
+CUST01276,71,1566.2,109457.12,Month-to-month,Fiber,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST01277,6,789.71,4965.87,Month-to-month,None,Yes,No,No,Mailed check,2,0,Churn
+CUST01278,31,1021.02,33533.14,Two year,DSL,Yes,No,No,Mailed check,1,0,Not Churn
+CUST01279,37,1224.54,43683.53,Two year,Fiber,Yes,No,No,Credit card,3,1,Churn
+CUST01280,56,1481.3,,Two year,DSL,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST01281,1,561.81,530.99,Month-to-month,None,Yes,No,No,Credit card,1,1,Not Churn
+CUST01282,17,1432.86,22411.33,One year,Fiber,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST01283,53,889.64,46943.04,One year,DSL,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01284,21,1634.59,37973.2,Month-to-month,Fiber,Yes,No,Yes,Electronic check,4,2,Churn
+CUST01285,37,1512.26,55818.04,Month-to-month,Fiber,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST01286,45,1273.36,51198.91,Two year,DSL,Yes,No,Yes,Bank transfer,3,0,Not Churn
+CUST01287,66,1648.59,115697.99,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,3,0,Churn
+CUST01288,13,1059.94,13627.51,Month-to-month,DSL,Yes,No,No,Mailed check,4,1,Churn
+CUST01289,23,1202.71,28190.67,Month-to-month,Fiber,No,No,No,Credit card,0,0,Churn
+CUST01290,60,1563.57,100552.92,One year,Fiber,Yes,Yes,No,Credit card,2,0,Not Churn
+CUST01291,12,1436.79,16544.61,One year,Fiber,No,No,No,Electronic check,3,1,Churn
+CUST01292,25,1703.76,44599.29,One year,Fiber,Yes,Yes,Yes,Bank transfer,0,1,Not Churn
+CUST01293,36,1330.16,47057.28,Month-to-month,DSL,Yes,No,Yes,Electronic check,2,0,Churn
+CUST01294,47,1304.86,68031.07,Month-to-month,DSL,Yes,No,No,Mailed check,2,0,Churn
+CUST01295,67,1128.13,68865.15,Month-to-month,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST01296,53,1789.12,97475.41,One year,Fiber,Yes,Yes,Yes,Bank transfer,1,0,Not Churn
+CUST01297,21,1211.94,24360.06,Two year,Fiber,Yes,No,No,Credit card,2,0,Not Churn
+CUST01298,47,1060.81,47435.53,One year,DSL,Yes,No,No,Electronic check,1,4,Churn
+CUST01299,25,1390.56,34746.3,Month-to-month,Fiber,Yes,No,No,Mailed check,3,1,Not Churn
+CUST01300,66,530.21,33525.95,Month-to-month,None,Yes,No,No,Credit card,1,0,Not Churn
+CUST01301,10,1619.1,16832.75,Month-to-month,Fiber,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST01302,29,1282.39,35518.27,One year,DSL,Yes,No,Yes,Credit card,2,1,Churn
+CUST01303,25,1699.33,41082.55,Two year,Fiber,Yes,Yes,Yes,Electronic check,1,0,Not Churn
+CUST01304,13,1079.36,13728.05,Two year,DSL,Yes,No,No,Credit card,3,0,Not Churn
+CUST01305,32,1470.39,43360.65,Month-to-month,Fiber,Yes,No,No,Credit card,1,2,Not Churn
+CUST01306,5,1155.78,5152.63,Month-to-month,Fiber,No,No,Yes,Credit card,2,1,Churn
+CUST01307,51,737.37,34617.95,Month-to-month,None,Yes,No,No,Credit card,2,2,Not Churn
+CUST01308,38,1560.86,57201.75,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,5,0,Churn
+CUST01309,65,638.1,44049.83,Month-to-month,None,No,No,No,Bank transfer,3,1,Churn
+CUST01310,4,1591.88,5929.39,Month-to-month,Fiber,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST01311,62,1608.41,90510.15,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,1,Not Churn
+CUST01312,54,1934.4,114878.59,One year,,Yes,Yes,Yes,Mailed check,0,0,Churn
+CUST01313,31,1834.54,55659.41,One year,Fiber,Yes,No,Yes,Bank transfer,2,0,Churn
+CUST01314,51,1598.83,78462.05,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,2,0,Not Churn
+CUST01315,49,1236.15,58344.3,One year,DSL,Yes,Yes,No,Mailed check,0,1,Not Churn
+CUST01316,40,1266.31,,One year,Fiber,Yes,No,No,Mailed check,1,1,Churn
+CUST01317,25,948.49,22656.11,One year,DSL,No,Yes,No,Mailed check,2,1,Churn
+CUST01318,45,1390.06,,One year,Fiber,Yes,Yes,No,Mailed check,3,3,Not Churn
+CUST01319,36,1325.24,52179.32,Month-to-month,DSL,Yes,Yes,No,Electronic check,0,0,Not Churn
+CUST01320,19,1300.11,23847.05,Month-to-month,Fiber,Yes,No,No,Electronic check,2,1,Churn
+CUST01321,47,1424.89,61422.45,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,3,0,Not Churn
+CUST01322,52,1688.26,80303.52,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,3,0,Not Churn
+CUST01323,18,1346.48,26143.07,Two year,Fiber,Yes,No,Yes,Credit card,3,0,Not Churn
+CUST01324,3,1561.86,4508.09,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,3,0,Not Churn
+CUST01325,7,1324.83,8705.05,Month-to-month,DSL,Yes,No,Yes,Credit card,3,0,Not Churn
+CUST01326,54,1739.02,84360.64,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,1,2,Not Churn
+CUST01327,53,1171.25,66715.51,Month-to-month,DSL,Yes,Yes,No,Credit card,0,1,Not Churn
+CUST01328,34,1115.38,41306.49,One year,Fiber,No,No,Yes,Electronic check,4,0,Churn
+CUST01329,36,1408.3,52491.42,Month-to-month,DSL,Yes,No,Yes,Bank transfer,0,1,Churn
+CUST01330,3,1062.68,2892.64,Month-to-month,Fiber,No,No,No,Electronic check,0,0,Churn
+CUST01331,10,515.07,5093.0,One year,None,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01332,4,1395.55,5887.8,Unknown,Fiber,Yes,No,No,Credit card,1,2,Not Churn
+CUST01333,40,1053.38,40008.52,Month-to-month,DSL,No,No,Yes,Mailed check,2,1,Not Churn
+CUST01334,58,1772.46,106379.83,Month-to-month,Fiber,Yes,No,Yes,Credit card,2,1,Churn
+CUST01335,62,1476.72,89311.62,Month-to-month,DSL,Yes,No,Yes,,6,1,Churn
+CUST01336,44,1201.81,49710.31,Month-to-month,DSL,Yes,No,No,Electronic check,1,0,Churn
+CUST01337,72,1405.79,95486.01,Two year,DSL,Yes,No,Yes,Electronic check,3,0,Not Churn
+CUST01338,15,1019.49,16879.83,One year,DSL,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST01339,72,1617.17,104834.1,One year,,Yes,No,Yes,Mailed check,3,3,Churn
+CUST01340,21,1161.68,21891.04,Month-to-month,Fiber,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST01341,3,1057.51,3177.39,Month-to-month,Fiber,Yes,No,No,Electronic check,1,2,Not Churn
+CUST01342,50,323.21,15702.4,One year,None,No,No,No,Credit card,0,1,Not Churn
+CUST01343,2,393.41,763.54,One year,None,No,No,No,Mailed check,0,1,Not Churn
+CUST01344,43,1617.88,62773.0,Two year,Fiber,Yes,Yes,No,Mailed check,1,0,Not Churn
+CUST01345,28,1346.53,36977.99,Month-to-month,Fiber,Yes,No,No,Credit card,2,1,Not Churn
+CUST01346,28,1108.68,31253.85,One year,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01347,39,1068.49,40991.77,Month-to-month,Fiber,Yes,No,No,Bank transfer,2,1,Churn
+CUST01348,9,1198.89,11468.64,Two year,Fiber,Yes,No,No,Mailed check,1,0,Not Churn
+CUST01349,59,1141.62,60766.6,One year,DSL,Yes,Yes,No,Electronic check,4,0,Not Churn
+CUST01350,6,702.26,3980.28,One year,None,Yes,No,No,Electronic check,0,0,Churn
+CUST01351,60,821.44,51586.82,Two year,DSL,Yes,No,No,Credit card,0,0,Not Churn
+CUST01352,48,1629.97,77805.73,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST01353,12,1625.36,18955.24,Month-to-month,Fiber,Yes,No,Yes,Credit card,3,2,Churn
+CUST01354,40,1543.92,60053.13,One year,Fiber,Yes,No,Yes,Mailed check,2,0,Not Churn
+CUST01355,61,1403.78,81292.7,Two year,DSL,Yes,No,Yes,Bank transfer,0,0,Not Churn
+CUST01356,2,1058.47,2321.27,One year,DSL,Yes,No,No,Credit card,4,1,Churn
+CUST01357,70,1289.61,89245.08,Two year,Fiber,Yes,Yes,No,Credit card,3,0,Not Churn
+CUST01358,66,1399.37,89670.75,Month-to-month,Fiber,Yes,No,No,Credit card,2,1,Not Churn
+CUST01359,20,1293.73,23592.98,Month-to-month,DSL,Yes,No,Yes,Electronic check,1,1,Churn
+CUST01360,25,1084.13,25679.04,One year,DSL,Yes,Yes,No,Bank transfer,2,0,Not Churn
+CUST01361,55,1185.41,72311.58,Month-to-month,DSL,Yes,Yes,No,Mailed check,1,2,Not Churn
+CUST01362,18,1547.69,26851.1,Two year,Fiber,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST01363,33,377.16,13578.12,Two year,None,Yes,No,No,Bank transfer,3,1,Not Churn
+CUST01364,48,639.51,33299.02,Month-to-month,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST01365,5,1700.73,8948.7,Two year,Fiber,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST01366,50,747.72,37331.25,Month-to-month,None,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST01367,33,1522.33,50280.83,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,2,0,Churn
+CUST01368,20,592.47,11230.07,Two year,None,Yes,No,No,Bank transfer,2,1,Not Churn
+CUST01369,32,1359.49,41941.4,Two year,Fiber,Yes,Yes,No,Mailed check,2,1,Not Churn
+CUST01370,11,1587.17,18228.48,One year,Fiber,Yes,Yes,Yes,,3,0,Not Churn
+CUST01371,11,1246.78,12640.49,Month-to-month,DSL,Yes,Yes,Yes,Electronic check,3,1,Churn
+CUST01372,5,1751.35,9559.76,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,3,0,Churn
+CUST01373,46,1248.19,52525.31,One year,Fiber,Yes,No,No,Mailed check,0,1,Not Churn
+CUST01374,50,1270.88,68735.71,Month-to-month,DSL,Yes,No,No,Mailed check,0,0,Churn
+CUST01375,8,1368.3,10895.2,Month-to-month,DSL,Yes,Yes,Yes,Credit card,0,1,Not Churn
+CUST01376,15,1260.02,19580.93,Month-to-month,Fiber,Yes,No,No,Credit card,2,0,Not Churn
+CUST01377,,1398.34,17764.83,One year,DSL,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST01378,55,,52042.31,Two year,DSL,No,Yes,No,Mailed check,4,1,Not Churn
+CUST01379,17,1561.38,27945.63,Month-to-month,Fiber,Yes,Yes,No,Credit card,1,0,Not Churn
+CUST01380,54,1340.72,64673.35,Month-to-month,DSL,Yes,Yes,No,Mailed check,4,1,Not Churn
+CUST01381,61,1292.17,74727.16,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST01382,17,1326.49,,Month-to-month,DSL,Yes,No,Yes,Credit card,3,0,Churn
+CUST01383,14,1042.08,15347.06,Month-to-month,DSL,No,No,Yes,Bank transfer,0,0,Churn
+CUST01384,68,1107.11,80373.9,Month-to-month,Fiber,No,Yes,No,Bank transfer,3,1,Not Churn
+CUST01385,45,1711.62,79939.97,One year,Fiber,Yes,No,Yes,Bank transfer,2,0,Not Churn
+CUST01386,2,1008.58,1880.39,Month-to-month,DSL,Yes,No,No,Credit card,0,4,Churn
+CUST01387,2,1103.63,2073.8,Month-to-month,DSL,Yes,No,No,Electronic check,2,0,Churn
+CUST01388,57,1508.13,78778.03,Month-to-month,Fiber,Yes,No,Yes,Credit card,3,0,Not Churn
+CUST01389,29,452.91,12296.66,Month-to-month,None,Yes,No,No,Bank transfer,2,0,Not Churn
+CUST01390,31,1785.27,59465.67,Month-to-month,Fiber,Yes,Yes,Yes,Electronic check,4,0,Not Churn
+CUST01391,23,1568.13,35555.69,Two year,Fiber,Yes,No,Yes,Bank transfer,1,0,Not Churn
+CUST01392,58,893.01,54910.51,Month-to-month,DSL,Yes,No,No,Bank transfer,1,1,Not Churn
+CUST01393,33,1142.86,39865.74,Month-to-month,DSL,Yes,No,No,Mailed check,1,0,Churn
+CUST01394,,1338.31,39765.94,One year,Fiber,No,Yes,Yes,Bank transfer,0,1,Not Churn
+CUST01395,10,1454.66,15829.47,One year,Fiber,Yes,No,No,Bank transfer,3,0,Not Churn
+CUST01396,8,1497.01,13235.68,Month-to-month,DSL,No,Yes,Yes,Bank transfer,2,2,Churn
+CUST01397,53,1740.06,96037.04,Two year,Fiber,Yes,Yes,No,Mailed check,4,1,Not Churn
+CUST01398,19,1571.92,32594.04,Month-to-month,Fiber,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST01399,53,1384.14,78669.29,Two year,DSL,Yes,Yes,Yes,Electronic check,1,0,Not Churn
+CUST01400,5,,6938.11,Month-to-month,DSL,Yes,No,Yes,Mailed check,1,0,Churn
+CUST01401,20,545.2,10755.8,Month-to-month,None,Yes,No,No,Electronic check,2,0,Not Churn
+CUST01402,58,1492.14,81334.19,Month-to-month,Fiber,Yes,No,No,Mailed check,3,2,Not Churn
+CUST01403,39,1291.57,51763.63,Month-to-month,DSL,Yes,No,Yes,Electronic check,0,1,Not Churn
+CUST01404,56,1786.39,108045.37,Two year,Fiber,Yes,Yes,Yes,Mailed check,4,0,Not Churn
+CUST01405,32,1465.93,48403.2,Two year,Fiber,Yes,Yes,No,Credit card,1,1,Not Churn
+CUST01406,46,1485.65,65907.91,One year,Fiber,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST01407,3,1503.37,4592.42,Month-to-month,Fiber,Yes,No,Yes,Mailed check,0,2,Churn
+CUST01408,42,1211.02,54837.37,Two year,,No,No,Yes,Electronic check,1,0,Not Churn
+CUST01409,47,1581.62,80649.72,Month-to-month,Fiber,Yes,No,Yes,Electronic check,2,0,Not Churn
+CUST01410,65,1678.23,118310.44,One year,Fiber,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST01411,3,1635.39,,Two year,Fiber,Yes,Yes,No,Electronic check,0,2,Not Churn
+CUST01412,17,1183.05,20188.14,Two year,DSL,No,No,Yes,Mailed check,0,0,Not Churn
+CUST01413,33,1417.59,,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,2,1,Not Churn
+CUST01414,35,1664.58,59697.86,One year,Fiber,Yes,Yes,Yes,Electronic check,1,0,Not Churn
+CUST01415,31,1469.93,,One year,Fiber,Yes,No,Yes,Electronic check,1,0,Not Churn
+CUST01416,30,1170.88,38330.11,Month-to-month,DSL,Yes,No,Yes,Credit card,3,2,Not Churn
+CUST01417,18,539.64,10588.17,One year,None,Yes,No,No,Electronic check,3,0,Not Churn
+CUST01418,12,1526.44,19944.42,One year,Fiber,Yes,No,Yes,Credit card,1,0,Not Churn
+CUST01419,21,1567.16,36005.12,Two year,Fiber,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST01420,7,1702.79,11784.77,One year,Fiber,Yes,Yes,Yes,Mailed check,1,1,Not Churn
+CUST01421,15,1427.29,20058.4,Two year,Fiber,Yes,Yes,No,Mailed check,2,0,Churn
+CUST01422,17,1386.94,21924.05,Month-to-month,DSL,Yes,No,Yes,Mailed check,2,2,Churn
+CUST01423,66,755.35,48610.73,One year,None,Yes,No,No,Electronic check,2,1,Not Churn
+CUST01424,17,977.01,15131.82,Month-to-month,DSL,Yes,No,No,Bank transfer,2,0,Churn
+CUST01425,10,1586.92,14904.02,One year,Fiber,Yes,No,Yes,Mailed check,3,0,Churn
+CUST01426,39,961.59,34103.18,Month-to-month,None,Yes,No,No,Mailed check,2,0,Not Churn
+CUST01427,9,1617.52,14297.21,Month-to-month,Fiber,Yes,Yes,Yes,Mailed check,0,3,Churn
+CUST01428,22,1018.3,22128.7,Two year,DSL,Yes,No,No,Credit card,2,0,Not Churn
+CUST01429,5,484.1,2588.42,Month-to-month,None,Yes,No,No,Credit card,0,0,Not Churn
+CUST01430,11,1614.99,16465.14,Month-to-month,Fiber,Yes,No,Yes,Bank transfer,1,1,Churn
+CUST01431,10,1570.47,15139.36,One year,Fiber,Yes,No,Yes,Electronic check,0,0,Not Churn
+CUST01432,53,1360.85,66108.09,Month-to-month,Fiber,No,No,Yes,Bank transfer,3,0,Not Churn
+CUST01433,36,1614.96,60905.03,Month-to-month,DSL,Yes,Yes,Yes,Credit card,0,1,Churn
+CUST01434,72,,32806.16,Month-to-month,None,Yes,No,No,Credit card,5,0,Churn
+CUST01435,1,1505.99,1666.27,Month-to-month,Fiber,Yes,No,Yes,Mailed check,2,3,Churn
+CUST01436,28,1402.97,40535.43,Two year,Fiber,Yes,Yes,No,Mailed check,3,1,Not Churn
+CUST01437,45,1511.53,62032.36,Two year,Fiber,Yes,No,Yes,Electronic check,1,2,Churn
+CUST01438,47,1100.77,54419.23,Two year,DSL,Yes,No,No,,1,0,Not Churn
+CUST01439,66,1449.54,93625.9,One year,DSL,Yes,Yes,Yes,Mailed check,3,0,Not Churn
+CUST01440,29,1459.58,40136.11,Month-to-month,DSL,Yes,Yes,No,Bank transfer,1,2,Not Churn
+CUST01441,62,1545.44,104151.61,One year,DSL,Yes,Yes,Yes,Bank transfer,2,0,Not Churn
+CUST01442,38,1307.34,-200,Month-to-month,Fiber,Yes,No,No,Mailed check,2,0,Not Churn
+CUST01443,58,1112.23,67196.85,Month-to-month,Fiber,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST01444,51,1446.42,79785.57,Month-to-month,Fiber,Yes,No,Yes,Mailed check,3,0,Churn
+CUST01445,62,1405.85,81549.01,One year,Fiber,No,Yes,Yes,Credit card,4,1,Churn
+CUST01446,17,1242.83,23372.65,Month-to-month,Fiber,Yes,Yes,No,Mailed check,1,0,Not Churn
+CUST01447,35,1328.49,51340.02,Month-to-month,DSL,Yes,No,Yes,Credit card,2,0,Not Churn
+CUST01448,7,685.57,4689.34,Month-to-month,None,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01449,55,1185.39,,One year,DSL,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01450,18,1250.58,23073.29,One year,Fiber,No,No,Yes,Mailed check,2,1,Not Churn
+CUST01451,14,1721.34,26035.56,Month-to-month,Fiber,Yes,Yes,Yes,,1,0,Churn
+CUST01452,8,1490.92,11146.09,Month-to-month,Fiber,Yes,No,Yes,Electronic check,3,1,Not Churn
+CUST01453,13,1347.27,17205.35,One year,DSL,Yes,Yes,No,Credit card,5,1,Not Churn
+CUST01454,2,1521.24,3322.18,Month-to-month,DSL,Yes,Yes,Yes,Bank transfer,2,1,Not Churn
+CUST01455,16,1236.98,20697.02,Two year,Fiber,Yes,No,No,Electronic check,2,0,Churn
+CUST01456,24,889.94,20043.74,Two year,DSL,No,No,Yes,Bank transfer,0,0,Not Churn
+CUST01457,43,556.8,23007.47,Month-to-month,None,Yes,No,No,Electronic check,1,0,Not Churn
+CUST01458,26,1746.52,49715.1,Month-to-month,Fiber,Yes,No,Yes,Mailed check,2,1,Churn
+CUST01459,48,,48255.17,Two year,Fiber,No,No,No,Credit card,1,0,Not Churn
+CUST01460,47,673.7,33733.75,One year,None,Yes,No,No,Electronic check,4,2,Churn
+CUST01461,18,1296.06,,Two year,Fiber,No,Yes,No,Mailed check,1,2,Not Churn
+CUST01462,35,1329.88,50813.22,Month-to-month,Fiber,Yes,No,Yes,Mailed check,1,0,Not Churn
+CUST01463,53,577.82,31897.45,Month-to-month,DSL,No,No,No,Electronic check,4,2,Churn
+CUST01464,41,1817.37,71166.45,Two year,Fiber,Yes,No,Yes,,3,0,Not Churn
+CUST01465,43,732.17,29953.56,Month-to-month,DSL,No,No,No,Electronic check,2,0,Churn
+CUST01466,9,932.33,9195.81,One year,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST01467,6,1159.99,7108.06,One year,Fiber,Yes,No,No,Credit card,3,1,Not Churn
+CUST01468,24,1549.22,34237.98,Two year,Fiber,Yes,Yes,No,Credit card,0,0,Not Churn
+CUST01469,22,1275.09,29872.03,Month-to-month,DSL,Yes,No,Yes,Electronic check,3,0,Churn
+CUST01470,71,1114.34,77998.89,One year,DSL,Yes,Yes,No,Electronic check,1,0,Not Churn
+CUST01471,68,1342.55,92268.56,Month-to-month,Fiber,Yes,Yes,No,Bank transfer,1,1,Not Churn
+CUST01472,68,1288.64,96547.35,Month-to-month,DSL,Yes,No,Yes,Mailed check,3,0,Churn
+CUST01473,15,1208.37,19392.12,Unknown,Fiber,Yes,No,No,Electronic check,1,2,Churn
+CUST01474,14,940.7,13395.98,Month-to-month,DSL,Yes,No,No,Electronic check,2,0,Churn
+CUST01475,25,1256.23,30915.74,Month-to-month,,Yes,No,Yes,Bank transfer,1,2,Not Churn
+CUST01476,62,902.31,59155.04,Month-to-month,DSL,No,No,No,Electronic check,2,2,Churn
+CUST01477,38,647.73,22685.83,Month-to-month,None,Yes,No,No,Credit card,0,2,Not Churn
+CUST01478,43,998.08,41293.14,One year,DSL,No,No,Yes,Bank transfer,1,0,Not Churn
+CUST01479,23,,25810.48,Month-to-month,DSL,No,No,No,Electronic check,4,0,Churn
+CUST01480,51,1060.8,53937.45,One year,DSL,Yes,No,No,Electronic check,1,0,Not Churn
+CUST01481,28,1627.19,43954.88,Month-to-month,Fiber,Yes,No,Yes,Credit card,3,0,Not Churn
+CUST01482,-1,1308.54,74168.85,Month-to-month,DSL,No,Yes,Yes,Electronic check,2,0,Not Churn
+CUST01483,53,1215.58,66523.59,Month-to-month,DSL,Yes,No,Yes,Electronic check,3,0,Churn
+CUST01484,18,1369.27,22905.21,Unknown,DSL,Yes,Yes,No,Electronic check,2,0,Churn
+CUST01485,8,913.33,8061.92,Month-to-month,DSL,Yes,No,No,Mailed check,3,1,Churn
+CUST01486,37,1138.05,40395.23,Month-to-month,DSL,Yes,No,No,Bank transfer,2,1,Not Churn
+CUST01487,67,1307.5,95855.64,Month-to-month,Fiber,Yes,No,No,Bank transfer,0,0,Not Churn
+CUST01488,36,1369.38,46747.54,One year,Fiber,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01489,34,693.6,25524.83,One year,None,Yes,No,No,Credit card,1,1,Not Churn
+CUST01490,69,547.3,41159.58,Month-to-month,None,Yes,No,No,Bank transfer,1,0,Not Churn
+CUST01491,24,1292.25,30778.7,Month-to-month,DSL,Yes,No,Yes,Bank transfer,2,0,Churn
+CUST01492,62,1119.08,67701.63,Month-to-month,DSL,Yes,Yes,No,Credit card,3,1,Not Churn
+CUST01493,41,1463.88,59543.28,One year,Fiber,Yes,No,No,Credit card,1,0,Churn
+CUST01494,22,1372.7,28544.93,One year,DSL,Yes,No,Yes,Mailed check,2,2,Churn
+CUST01495,70,1774.66,131099.74,Two year,Fiber,Yes,Yes,Yes,Electronic check,1,0,Not Churn
+CUST01496,43,1430.45,58271.4,Two year,DSL,Yes,No,Yes,Credit card,0,0,Not Churn
+CUST01497,41,1746.98,67813.99,Two year,Fiber,Yes,Yes,Yes,Mailed check,1,0,Not Churn
+CUST01498,25,1689.36,40491.03,One year,DSL,Yes,Yes,Yes,Bank transfer,2,1,Not Churn
+CUST01499,24,701.66,17001.08,Month-to-month,None,Yes,No,No,Credit card,1,0,Not Churn
+CUST01500,41,803.8,29915.96,Month-to-month,None,Yes,No,No,Bank transfer,1,1,Not Churn
