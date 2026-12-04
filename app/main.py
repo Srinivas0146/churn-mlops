@@ -16,7 +16,7 @@ import churn.features  # noqa: F401  (needed so joblib can unpickle FeatureBuild
 ROOT = Path(__file__).resolve().parent.parent
 MODEL_PATH = Path(os.getenv("MODEL_PATH", ROOT / "models" / "churn_model.joblib"))
 METRICS_PATH = MODEL_PATH.with_name("metrics.json")
-APP_VERSION = os.getenv("APP_VERSION", "1.0.0")
+APP_VERSION = os.getenv("APP_VERSION", "1.1.0")
 state = {"model": None, "name": None}
 
 
